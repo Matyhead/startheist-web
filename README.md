@@ -86,6 +86,10 @@ v `/assets/v2`. Vznikají v repu hry ve složce `v2/tools`:
 - osm scének ze hry: `web_scenes.sh film SNÍMKY scéna…`, smyčky a GIFy pro Steam `web_encode.sh`,
 - samolepky smyslů a nástrojů: `render_ui_icons.gd --size=384`, fotky míst `render_postcards.gd --width=`.
 
+Textury (`felt_over.avif`, `card_over.avif`) jsou černá vlákna s průhledností přes `background-color`.
+Nepoužívat `background-blend-mode`: Safari na iPhonu ho u velkých ploch vynechá a texty nejsou vidět
+(hlášeno 26. 12.). Obsah nesmí být před najetím neviditelný, `.reveal` ho jen posouvá.
+
 Stránka si hraje: posuvník „Jak nahlas to řekne?“ má dosahy ze hry (šepot 3, řeč 9, křik 13)
 a kdo scrolluje moc rychle, na toho nejvýš dvakrát za návštěvu vykoukne kočka. S omezenými
 animacemi v systému se nic nehýbe.

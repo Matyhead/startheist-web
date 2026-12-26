@@ -23,8 +23,10 @@
 	--text: "Hush Text", "Trebuchet MS", system-ui, sans-serif;
 	--news: Georgia, "Times New Roman", serif;
 	--gutter: clamp(20px, 5vw, 64px);
-	--felt: url("/assets/v2/ui/felt.jpg");
-	--card: url("/assets/v2/ui/card.jpg");
+	/* Vlákna jsou černá s průhledností přes barvu prvku. Míchání přes background-blend-mode ne:
+	   Safari na iPhonu ho u velkých ploch vynechá, zbude světlá textura a text na ní není vidět. */
+	--felt: url("/assets/v2/ui/felt_over.avif");
+	--card: url("/assets/v2/ui/card_over.avif");
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -50,11 +52,11 @@ button { font: inherit; }
 .wrap--narrow { width: min(820px, 100% - 2 * var(--gutter)); }
 
 /* --- Látka: sekce --- */
-.patch { --c: var(--plum); position: relative; padding: clamp(84px, 11vw, 150px) 0; background: var(--c) var(--felt) 0 0 / 460px; background-blend-mode: multiply; }
+.patch { --c: var(--plum); position: relative; padding: clamp(84px, 11vw, 150px) 0; background: var(--c) var(--felt) 0 0 / 460px; }
 /* Kraj ustřižený zoubkovými nůžkami přesahuje na předchozí kus látky. */
-.patch::before { content: ""; position: absolute; z-index: 2; left: 0; right: 0; top: -13px; height: 14px; background: inherit; background-blend-mode: inherit; -webkit-mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 26px 100%; mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 26px 100%; filter: drop-shadow(0 -3px 3px #0006); }
+.patch::before { content: ""; position: absolute; z-index: 2; left: 0; right: 0; top: -13px; height: 14px; background: inherit; -webkit-mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 26px 100%; mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 26px 100%; filter: drop-shadow(0 -3px 3px #0006); }
 /* Steh pod krajem. */
-.patch::after { content: ""; position: absolute; z-index: 2; left: 0; right: 0; top: 17px; height: 4px; background: repeating-linear-gradient(90deg, var(--stitch, #fcf0d8b3) 0 17px, #0000 17px 28px); border-radius: 3px; box-shadow: 0 2px 2px #0004; opacity: .85; pointer-events: none; }
+.patch::after { content: ""; position: absolute; z-index: 2; left: 0; right: 0; top: 17px; height: 4px; background: repeating-linear-gradient(90deg, var(--stitch, #fcf0d8b3) 0 17px, #0000 17px 28px); border-radius: 3px; opacity: .85; pointer-events: none; }
 .patch--red { --c: #a33429; --stitch: #ffd9a0c0; --strong: #ffd98a; }
 .patch--navy { --c: #24405f; --strong: var(--sky); }
 .patch--teal { --c: #1f5c5c; }
@@ -74,7 +76,7 @@ button { font: inherit; }
 .note { font-size: 16px; opacity: .86; }
 
 /* --- Knoflíky a tlačítka --- */
-.btn { --b: var(--gold); position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 60px; padding: 14px 32px; border: 0; border-radius: 13px; color: var(--ink); background: var(--b) var(--felt) 0 0 / 300px; background-blend-mode: multiply; font: 400 21px/1.15 var(--cut); text-align: left; text-decoration: none; cursor: pointer; box-shadow: 0 5px 0 #0005, 0 12px 22px #0005; transition: transform .12s, box-shadow .12s, filter .12s; }
+.btn { --b: var(--gold); position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 60px; padding: 14px 32px; border: 0; border-radius: 13px; color: var(--ink); background: var(--b) var(--felt) 0 0 / 300px; font: 400 21px/1.15 var(--cut); text-align: left; text-decoration: none; cursor: pointer; box-shadow: 0 5px 0 #0005, 0 12px 22px #0005; transition: transform .12s, box-shadow .12s, filter .12s; }
 .btn::after { content: ""; position: absolute; inset: 6px; border: 2px dashed #6b4518b0; border-radius: 9px; pointer-events: none; }
 .btn:hover { filter: brightness(1.08); }
 .btn:active { transform: translateY(4px); box-shadow: 0 1px 0 #0005, 0 4px 10px #0005; }
@@ -86,10 +88,10 @@ button { font: inherit; }
 .btn--sm { min-height: 50px; padding: 10px 26px; font-size: 18px; }
 
 /* --- Navigace se zipem --- */
-.nav { position: fixed; inset: 0 0 auto; z-index: 50; background: #2a1e30 var(--felt) 0 0 / 460px; background-blend-mode: multiply; }
+.nav { position: fixed; inset: 0 0 auto; z-index: 50; background: #2a1e30 var(--felt) 0 0 / 460px; }
 .nav__inner { display: flex; align-items: center; gap: 24px; height: 62px; width: min(1320px, 100% - 2 * clamp(14px, 3vw, 40px)); margin: 0 auto; }
 .nav__brand { transition: opacity .3s, transform .3s; }
-.nav__brand img { height: 41px; width: auto; margin-top: -5px; }
+.nav__brand img { height: 37px; width: auto; margin-top: -10px; }
 /* Nahoře je velké logo v úvodu, malé se ukáže, až zmizí. */
 .nav.is-top .nav__brand { opacity: 0; transform: translateY(-12px); pointer-events: none; }
 .nav__links { display: flex; gap: 4px; margin-left: auto; }
@@ -126,7 +128,7 @@ button { font: inherit; }
 .hero__facts a { color: var(--cream); text-underline-offset: 3px; }
 
 /* --- Scéna: video ve švu --- */
-.scene { position: relative; padding: 13px; border-radius: 18px; background: var(--frame, #4a3850) var(--felt) 0 0 / 380px; background-blend-mode: multiply; box-shadow: 0 18px 40px #0007, 0 2px 0 #fff2 inset; }
+.scene { position: relative; padding: 13px; border-radius: 18px; background: var(--frame, #4a3850) var(--felt) 0 0 / 380px; box-shadow: 0 18px 40px #0007, 0 2px 0 #fff2 inset; }
 .scene::after { content: ""; position: absolute; inset: 5px; border: 2px dashed #fcf0d890; border-radius: 14px; pointer-events: none; }
 .scene video, .scene > img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 9px; background: #120c14; }
 .scene figcaption { --strong: #ffd98a; padding: 13px 10px 5px; font-size: 16px; line-height: 1.45; color: var(--cream); }
@@ -142,16 +144,16 @@ button { font: inherit; }
 
 /* --- Plán na noc (papír) --- */
 .plan { position: relative; z-index: 3; display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: clamp(36px, 6vw, 90px); align-items: start; }
-.sheet { position: relative; padding: 46px clamp(24px, 3vw, 42px) 38px; color: var(--ink); background: var(--paper) var(--card) 0 0 / 460px; background-blend-mode: multiply; transform: rotate(1.4deg); box-shadow: 0 20px 44px #0008; --strong: #a92c1b; }
+.sheet { position: relative; padding: 46px clamp(24px, 3vw, 42px) 38px; color: var(--ink); background: var(--paper) var(--card) 0 0 / 460px; transform: rotate(1.4deg); box-shadow: 0 20px 44px #0008; --strong: #a92c1b; }
 .sheet::before { content: ""; position: absolute; left: 50%; top: -20px; width: 150px; height: 36px; margin-left: -75px; background: url("/assets/v2/ui/tape.avif") center / 100% 100%; transform: rotate(-2.4deg); opacity: .9; filter: sepia(.6) saturate(1.6); }
 .sheet ol { counter-reset: plan; margin-top: 20px; }
 .sheet li { counter-increment: plan; position: relative; padding: 14px 0 14px 54px; border-top: 2px dashed #33222b30; }
 .sheet li::before { content: counter(plan); position: absolute; left: 4px; top: 11px; font: 400 36px/1 var(--cut); color: var(--thread); }
 
 /* --- Zkouška ucha --- */
-.ear { margin-top: clamp(52px, 7vw, 92px); padding: clamp(24px, 3.4vw, 44px); border-radius: 22px; color: var(--ink); background: var(--paper) var(--card) 0 0 / 520px; background-blend-mode: multiply; box-shadow: 0 18px 44px #0007; --strong: #a92c1b; }
+.ear { margin-top: clamp(52px, 7vw, 92px); padding: clamp(24px, 3.4vw, 44px); border-radius: 22px; color: var(--ink); background: var(--paper) var(--card) 0 0 / 520px; box-shadow: 0 18px 44px #0007; --strong: #a92c1b; }
 .ear__top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px 48px; align-items: end; }
-.ear__stage { position: relative; height: clamp(180px, 23vw, 270px); margin: 26px 0 0; overflow: hidden; border-radius: 14px 14px 0 0; background: #24405f var(--felt) 0 0 / 420px; background-blend-mode: multiply; --reach: 3; }
+.ear__stage { position: relative; height: clamp(180px, 23vw, 270px); margin: 26px 0 0; overflow: hidden; border-radius: 14px 14px 0 0; background: #24405f var(--felt) 0 0 / 420px; --reach: 3; }
 .ear__stage > * { position: absolute; }
 .ear__icon { z-index: 3; left: 1.5%; top: 10px; width: clamp(74px, 9.5vw, 116px); transition: filter .2s; filter: drop-shadow(0 6px 8px #0007); }
 .ear__stage.is-heard .ear__icon { filter: drop-shadow(0 6px 8px #0007) saturate(2.4) hue-rotate(-14deg) brightness(.94); animation: twitch .32s 3; }
@@ -183,7 +185,7 @@ button { font: inherit; }
 
 /* --- Nástroje na kartičce z galanterie --- */
 .kit { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 26px; }
-.kit li { position: relative; padding: 26px 22px 26px; color: var(--ink); background: var(--paper) var(--card) 0 0 / 420px; background-blend-mode: multiply; border-radius: 6px 6px 14px 14px; box-shadow: 0 10px 22px #0004; --strong: #a92c1b; }
+.kit li { position: relative; padding: 26px 22px 26px; color: var(--ink); background: var(--paper) var(--card) 0 0 / 420px; border-radius: 6px 6px 14px 14px; box-shadow: 0 10px 22px #0004; --strong: #a92c1b; }
 .kit li:nth-child(odd) { transform: rotate(-1.2deg); }
 .kit li:nth-child(even) { transform: rotate(.9deg) translateY(12px); }
 .kit li::before { content: ""; display: block; width: 46px; height: 13px; margin: -8px auto 12px; border-radius: 8px; background: #a97c49; box-shadow: 0 2px 3px #0005 inset; }
@@ -231,8 +233,8 @@ button { font: inherit; }
 
 /* --- Noviny --- */
 .news { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
-.paper { --strong: #a92c1b; padding: clamp(16px, 2.2vw, 28px); color: #231a1e; background: #f1ead7 var(--card) 0 0 / 520px; background-blend-mode: multiply; font-family: var(--news); transform: rotate(-1.3deg); box-shadow: 0 22px 50px #0009; }
-.paper__top { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 12px 20px; color: #fff; background: #c01616 var(--felt) 0 0 / 360px; background-blend-mode: multiply; }
+.paper { --strong: #a92c1b; padding: clamp(16px, 2.2vw, 28px); color: #231a1e; background: #f1ead7 var(--card) 0 0 / 520px; font-family: var(--news); transform: rotate(-1.3deg); box-shadow: 0 22px 50px #0009; }
+.paper__top { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 12px 20px; color: #fff; background: #c01616 var(--felt) 0 0 / 360px; }
 .paper__top b { font: 400 clamp(32px, 4.4vw, 58px)/1 var(--cut); color: #fff; }
 .paper__top span { text-align: right; font: 400 16px/1.35 var(--cut); color: #ffe14a; }
 .paper__lead { position: relative; margin: 18px 0; padding-bottom: 18px; border-bottom: 2px solid #231a1e; }
@@ -264,7 +266,7 @@ button { font: inherit; }
 .reqs li::before { content: ""; position: absolute; left: 0; top: .72em; width: 13px; height: 4px; border-radius: 2px; background: var(--thread); }
 .steps { counter-reset: s; }
 .steps li { counter-increment: s; position: relative; padding: 0 0 26px 62px; }
-.steps li::before { content: counter(s); position: absolute; left: 0; top: -4px; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; font: 400 23px/1 var(--cut); color: #fff; background: var(--thread) var(--felt) 0 0 / 200px; background-blend-mode: multiply; box-shadow: 0 0 0 3px var(--c), 0 0 0 5px #7a4f2770; }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: -4px; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; font: 400 23px/1 var(--cut); color: #fff; background: var(--thread) var(--felt) 0 0 / 200px; box-shadow: 0 0 0 3px var(--c), 0 0 0 5px #7a4f2770; }
 .steps li:not(:last-child)::after { content: ""; position: absolute; left: 20px; top: 50px; bottom: 6px; width: 4px; background: repeating-linear-gradient(0deg, #7a4f27a0 0 12px, #0000 12px 20px); border-radius: 2px; }
 .steps p { margin-top: 5px; font-size: 17px; line-height: 1.55; }
 .shout { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px clamp(32px, 5vw, 72px); margin-top: clamp(48px, 6vw, 76px); padding-top: 40px; border-top: 4px dashed #7a4f2770; }
@@ -284,7 +286,7 @@ kbd { display: inline-block; min-width: 34px; padding: 5px 9px 7px; margin-right
 /* --- Ovládání --- */
 .tabs__list { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 30px; }
 .tabs__list button { padding: 12px 24px; border: 2px dashed #fcf0d880; border-radius: 11px; color: var(--cream); background: none; font: 400 19px/1 var(--cut); cursor: pointer; }
-.tabs__list button[aria-selected="true"] { color: var(--ink); background: var(--gold) var(--felt) 0 0 / 300px; background-blend-mode: multiply; border-color: #6b4518b0; }
+.tabs__list button[aria-selected="true"] { color: var(--ink); background: var(--gold) var(--felt) 0 0 / 300px; border-color: #6b4518b0; }
 .keys { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 56px; }
 .keys div { display: flex; align-items: center; gap: 14px; padding: 11px 0; border-bottom: 2px dashed #fcf0d82e; font-size: 17px; line-height: 1.35; }
 .keys div > span { flex: none; min-width: 150px; }
@@ -372,13 +374,14 @@ kbd { display: inline-block; min-width: 34px; padding: 5px 9px 7px; margin-right
 	.hero__logo { width: min(250px, 64vw); }
 }
 
-.reveal { opacity: 0; transform: translateY(26px); transition: opacity .6s, transform .6s cubic-bezier(.2, .8, .3, 1); }
-.reveal.is-visible { opacity: 1; transform: none; }
+/* Obsah je vidět vždycky, při najetí se jen dosune: nic nesmí čekat na skript neviditelné. */
+.reveal { transform: translateY(26px); transition: transform .6s cubic-bezier(.2, .8, .3, 1); }
+.reveal.is-visible { transform: none; }
 .sheet.reveal { transform: translateY(26px) rotate(3deg); }
 .sheet.reveal.is-visible { transform: rotate(1.4deg); }
 @media (max-width: 600px) { .sheet.reveal.is-visible { transform: none; } }
 @media (prefers-reduced-motion: reduce) {
 	html { scroll-behavior: auto; }
 	*, *::before, *::after { animation: none !important; transition: none !important; }
-	.reveal { opacity: 1; transform: none; }
+	.reveal { transform: none; }
 }

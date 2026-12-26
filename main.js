@@ -1,5 +1,6 @@
 // Hush Heist web: videa se načtou a hrají, až když jsou vidět; úvodní video na šířku nebo na výšku,
-// navigace, záložky, trailer, hodiny na „kameře“ v úvodu, přepínač jazyka, fáze webu z config.js
+// zip v navigaci (kolik stránky je za tebou), zkouška ucha, kočka, která nemá ráda hlasité
+// scrollování, záložky, trailer, přepínač jazyka, fáze webu z config.js
 // (playtest / již brzy na Steamu, odkaz na Steam a na zpětnou vazbu), sdílení odkazu a údaje
 // o nejnovější verzi dema z GitHubu (Windows i Mac, na Macu je Mac hlavní tlačítko).
 // Stejný skript pro českou (/) i anglickou (/en) stránku: jazyk pozná z <html lang>.
@@ -47,22 +48,111 @@
 		})
 	);
 
-	// Navigace: pozadí po odscrollování, mobilní menu.
+	// Navigace: zip se zapíná podle toho, kolik stránky je za tebou, a mobilní menu.
 	const nav = document.getElementById("nav");
 	const toggle = document.getElementById("nav-toggle");
-	const onScroll = () => nav.classList.toggle("is-scrolled", window.scrollY > 40);
+	const zipper = nav.querySelector(".zip");
+	const onScroll = () => {
+		const length = document.documentElement.scrollHeight - window.innerHeight;
+		zipper.style.setProperty("--at", length > 0 ? Math.min(1, Math.max(0, window.scrollY / length)).toFixed(4) : 0);
+		nav.classList.toggle("is-top", window.scrollY < window.innerHeight * 0.4);
+	};
 	onScroll();
 	window.addEventListener("scroll", onScroll, { passive: true });
+	window.addEventListener("resize", onScroll);
+	const closeMenu = () => {
+		nav.classList.remove("is-open");
+		toggle.setAttribute("aria-expanded", "false");
+	};
 	toggle.addEventListener("click", () => {
 		const open = nav.classList.toggle("is-open");
 		toggle.setAttribute("aria-expanded", String(open));
 	});
-	document.querySelectorAll("#nav-links a").forEach((link) =>
-		link.addEventListener("click", () => {
-			nav.classList.remove("is-open");
-			toggle.setAttribute("aria-expanded", "false");
-		})
-	);
+	document.querySelectorAll("#nav-links a").forEach((link) => link.addEventListener("click", closeMenu));
+	document.addEventListener("keydown", (event) => {
+		if (event.key === "Escape") closeMenu();
+	});
+
+	// Zkouška ucha: dosahy jsou ze hry (šepot 3 m, řeč 9 m, křik 13 m), zloděj stojí 7 m od ucha; na metru jsou kroky, metry by k loutkám velkým jako dlaň neseděly.
+	const range = document.getElementById("ear-range");
+	if (range) {
+		const stage = document.getElementById("ear-stage");
+		const say = document.getElementById("ear-say");
+		const THIEF = 7;
+		const lines = czech
+			? [
+					"Šepot. Ucho o něm neví.",
+					"Polohlasem. Zatím dobré, ale hlídač už si narovnal čepici.",
+					"Normální řeč. Hlídač právě slyšel, že prasátko je přímo tady.",
+					"Křik. Slyší ho ucho, hlídač i celá parta. Teď by to chtělo jít jinam.",
+				]
+			: [
+					"A whisper. The ear has no idea.",
+					"Under his breath. Fine so far, but the guard just straightened their cap.",
+					"Normal voice. The guard has just heard that the piggy bank is right here.",
+					"A shout. The ear heard it, the guard heard it, everyone did. Time to be somewhere else.",
+				];
+		const update = () => {
+			const level = range.value / 100;
+			const reach = level < 0.6 ? 3 + (level / 0.6) * 6 : 9 + ((level - 0.6) / 0.4) * 4;
+			const heard = reach >= THIEF;
+			stage.style.setProperty("--reach", reach.toFixed(2));
+			stage.classList.toggle("is-heard", heard);
+			stage.querySelectorAll("[data-mood]").forEach((img) => img.classList.toggle("is-off", (img.dataset.mood === "loud") !== heard));
+			const line = lines[heard ? (reach > 11 ? 3 : 2) : reach > 4.4 ? 1 : 0];
+			if (say.textContent !== line) say.textContent = line;
+		};
+		range.addEventListener("input", update);
+		update();
+	}
+
+	// Kočka v sekci o kočce otevře oči, až na ni člověk doscrolluje.
+	const sleeper = document.getElementById("cat-peek");
+	if (sleeper) {
+		new IntersectionObserver(
+			(entries) => entries.forEach((entry) => setTimeout(() => sleeper.classList.toggle("is-awake", entry.isIntersecting), entry.isIntersecting ? 900 : 0)),
+			{ threshold: 0.75 }
+		).observe(sleeper);
+	}
+
+	// Kdo scrolluje moc rychle, toho kočka slyší. Vykoukne nejvýš dvakrát za návštěvu.
+	const peek = document.getElementById("peek");
+	if (peek && !reduceMotion) {
+		let last = window.scrollY;
+		let time = performance.now();
+		let noise = 0;
+		let visits = 0;
+		let quietUntil = time + 4000;
+		window.addEventListener(
+			"scroll",
+			() => {
+				const now = performance.now();
+				const pause = Math.max(now - time, 8);
+				const speed = Math.abs(window.scrollY - last) / pause;
+				last = window.scrollY;
+				time = now;
+				// Klik na odkaz v menu není hluk: ten posouvá stránku sám.
+				if (now < quietUntil) return;
+				noise = Math.max(0, noise - pause / 900) + (speed > 4 ? pause / 420 : 0);
+				if (noise < 1 || visits >= 2) return;
+				noise = 0;
+				visits += 1;
+				quietUntil = now + 25000;
+				if (!peek.querySelector("img")) {
+					const img = new Image(620, 524);
+					img.src = "/assets/v2/ui/cat_awake.avif";
+					img.alt = "";
+					peek.append(img);
+				}
+				setTimeout(() => peek.classList.add("is-up"), 120);
+				setTimeout(() => peek.classList.remove("is-up"), 3400);
+			},
+			{ passive: true }
+		);
+		document.addEventListener("click", (event) => {
+			if (event.target.closest('a[href^="#"]')) quietUntil = Math.max(quietUntil, performance.now() + 2500);
+		});
+	}
 
 	// Objevení sekcí při scrollu.
 	const revealer = new IntersectionObserver(
@@ -81,7 +171,7 @@
 	// Úvodní video: na telefonu na výšku verze na výšku. Plakát pod ním je <picture>.
 	const hero = document.querySelector(".hero__video");
 	if (hero && !reduceMotion) {
-		const tall = window.matchMedia("(max-aspect-ratio: 3/4)");
+		const tall = window.matchMedia("(max-aspect-ratio: 1/1)");
 		const load = () => {
 			hero.classList.remove("is-playing");
 			hero.src = tall.matches ? hero.dataset.tall : hero.dataset.wide;
@@ -135,30 +225,6 @@
 		);
 		videos.forEach((video) => watcher.observe(video));
 	}
-	// Nástroje: najetí myší pustí záznam od začátku.
-	document.querySelectorAll(".tool").forEach((tool) => {
-		const video = tool.querySelector("video");
-		tool.addEventListener("mouseenter", () => {
-			if (video.src) video.currentTime = 0;
-			play(video);
-		});
-	});
-
-	// Hodiny na záznamu v úvodu (běží od 23:47:12 jako noc v obchodě).
-	const clock = document.querySelector("[data-clock]");
-	if (clock) {
-		const start = Date.now();
-		const tick = () => {
-			const total = 23 * 3600 + 47 * 60 + 12 + Math.floor((Date.now() - start) / 1000);
-			const h = Math.floor(total / 3600) % 24;
-			const m = Math.floor(total / 60) % 60;
-			const s = total % 60;
-			clock.textContent = `${czech ? "STŘEDA" : "WED"} ${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
-		};
-		tick();
-		setInterval(tick, 1000);
-	}
-
 	// Záložky ovládání.
 	const tabs = document.querySelectorAll("[role=tab]");
 	tabs.forEach((tab) =>
@@ -241,8 +307,6 @@
 	const other = onMac ? "win" : "mac";
 	document.querySelectorAll("[data-dl]").forEach((link) => {
 		link.href = zip[mine];
-		const label = link.querySelector("[data-os-label]");
-		if (label) label.textContent = label.dataset[mine];
 		// Po kliknutí se stahování rozběhne a stránka sjede na návod pro testery.
 		link.addEventListener("click", () => setTimeout(() => document.getElementById("navod").scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "center" }), 350));
 	});
@@ -253,8 +317,8 @@
 	const win = document.getElementById("download-win");
 	const mac = document.getElementById("download-mac");
 	if (onMac && win && mac) {
-		win.classList.replace("btn--gold", "btn--ghost");
-		mac.classList.replace("btn--ghost", "btn--gold");
+		win.classList.add("btn--plain");
+		mac.classList.remove("btn--plain");
 		mac.parentElement.insertBefore(mac, win);
 	}
 

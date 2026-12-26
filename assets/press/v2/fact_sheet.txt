@@ -1,0 +1,55 @@
+HUSH HEIST · FACT SHEET
+https://startheist.com/press
+Updated: December 2026. Details may change before launch.
+
+The heist where the guard hears every word you say.
+Keep your voice down.
+
+FACTS
+Title: Hush Heist
+Genre: Asymmetric co-op heist, thieves vs. the guard, proximity voice chat
+Players: 2–7 online through Steam, one of the players hosts
+Platforms: Windows, macOS (Steam)
+Languages: English, Czech, German, Polish, Spanish, Simplified Chinese
+Release date: TBA
+Price: TBA
+Developer: Matyáš Kouřil, České Budějovice, Czech Republic. Team of 1
+Engine: Godot 4
+Achievements: 21
+
+DESCRIPTION (free to copy)
+Hush Heist is a heist game for 2–7 players on Windows and Mac, made by Matyáš Kouřil, a solo developer in the Czech Republic. Players are knitted thieves the size of a hand, robbing toy houses in a dark apartment. They carry loot on stretchy rubber arms and talk on proximity voice chat. One friend plays the guard, and the house is on the guard's side: eyes on the walls, ears on the ceilings and a wind-up wasp with a needle. Whatever the thieves say under an ear, the guard hears. And if they get caught, the cat wakes up. More at startheist.com.
+
+ABOUT THE GAME
+Hush Heist is a comedy about a burglary where your own mouth is the weak spot. It's night in an ordinary apartment. In the attic, on a desk and under a lemon tree stand little houses made of toy bricks, old books and a picnic basket. The crew breaks in, takes a smartphone, a chess queen or Grandma's sugar bowl and hauls it to a van made from a shoebox.
+
+The guard can't leave the office, but sees what the eyes see and hears what the ears hear. An ear catches a whisper only from up close and a shout from across the room. Ears and noses only tip off the guard. A sting, a thief in the hamster cage or, after the first 40 seconds, an eye that spots you will wake the cat, and then the crew has a few minutes to get into the van. Whoever stays outside becomes her new toy.
+
+Then everyone heads back to the pub to argue about whose fault it was.
+
+KEY FEATURES
+1. Your voice gives you away. Friends hear you by distance and walls muffle you. The guard hears anything said near an ear. No mic? Type it and your puppet mumbles it out loud.
+2. One friend is the guard. Lock doors, sound the alarm, turn off the lights, talk through the mouth on the ceiling and fly the wasp, needle first. Nobody wants to guard? The house guards itself.
+3. Rubber arms, real falls. Loot hangs off arms that stretch, squeak and snap. Heavy things take two. Banana peels and thrown chairs knock you flat with real physics.
+4. Then the cat comes. Once she's awake, the crew has a few minutes to get out. Whoever misses the van gets no share.
+5. The pub between jobs. Throw a knife at the job you want, climb into the trash bin to be the guard, spend the crew kitty at the boss's shop. Miss his quota and you're fired, right across the pub.
+6. Six kinds of places. A department store of toy bricks, a wicker villa, a museum of books, a cookie tin bank, a casino of playing cards and a TV station of videotapes. All but the store are laid out differently from job to job. Every round ends on the front page of a tabloid, and you can save its funniest moment as a GIF.
+
+DID YOU USE AI?
+I'm one developer, and I made Hush Heist with the help of an AI assistant. It helped write the game's code and the scripts that build its 3D models, textures, fonts, sound effects and music. No image, music or voice generators were used.
+
+The in-game text was drafted with AI assistance, and the German, Polish, Spanish and Simplified Chinese translations are AI translations that native speakers haven't reviewed. The game generates no AI content while it runs. The Steam page says the same.
+
+ČESKY
+Loupež, při které hlídač slyší každé vaše slovo.
+
+Hush Heist je hra o loupeži pro 2–7 hráčů na Windows a Mac od Matyáše Kouřila, sólo vývojáře z Česka. Hráči jsou pletení zloději velcí jako dlaň a v nočním bytě vykrádají domečky z hraček. Lup nosí na gumových rukou a domlouvají se hlasem, který slábne se vzdáleností. Jeden kamarád hraje hlídače a dům je na jeho straně: má oči na zdech, uši na stropech a natahovací vosu s jehlou. Co zloději řeknou pod uchem, hlídač slyší. A když je chytí, vzbudí se kočka. Víc na startheist.com.
+
+Vydání: bude oznámeno
+Cena: bude oznámena
+Platformy: Windows, macOS (Steam)
+Jazyky: čeština, angličtina, němčina, polština, španělština, zjednodušená čínština
+Vývojář: Matyáš Kouřil, České Budějovice, sólo vývojář
+
+CONTACT
+Matyáš Kouřil, https://startheist.com/press

@@ -35,11 +35,11 @@ V HTML se obsah pro jednotlivé fáze označuje třídami `if-playtest` a `if-so
 
 ## Media kit `/press`
 
-Stránka pro novináře a tvůrce (`press/index.html`, `press.css`, `press.js`, soubory v `assets/press/`,
-balík `assets/press/hush-heist-presskit.zip`). Po změně textů v `assets/press/` přebalit ZIP:
+Stránka pro novináře a tvůrce (`press/index.html`, `press.css`, `press.js`, soubory v `assets/press/v2/`,
+balík `assets/press/v2/hush-heist-presskit.zip`). Po změně textů v `assets/press/v2/` přebalit ZIP:
 
 ```bash
-cd assets/press && rm hush-heist-presskit.zip && zip -X -r hush-heist-presskit.zip README.txt fact_sheet.txt logo keyart screenshots
+cd assets/press/v2 && zip -X -r hush-heist-presskit.zip README.txt fact_sheet.txt logo keyart screenshots cutouts gifs
 ```
 
 ## Administrace `/admin`
@@ -74,15 +74,28 @@ verze pro Mac.
 Nová verze se vydá z repa hry skriptem `tools/publish_demo.sh` (export pro Windows i Mac
 a nový release s oběma zipy). Web se kvůli tomu měnit nemusí.
 
-## Videa
+## Vzhled a média (V2)
 
-Videa a obrázky jsou natočené přímo ze hry (Godot, skriptované záběry v `tools/record_web.gd`
-v repu hry, s `--lang=en|cs`) a převedené na H.264 MP4 (ffmpeg, libx264, bez zvuku). Videa se
-načítají a hrají, až když jsou na obrazovce. Úvodní video je ve dvou verzích: `hero.mp4` na šířku
-a `hero_tall.mp4` na výšku pro telefony (skript vybere podle poměru stran, plakát je `<picture>`).
-Hero, `talk`, `stairs`, `stun` a `museum` jsou sestříhané ze záběrů traileru (`tools/record_trailer.gd`),
-`carry` a `stretch` z `record_web.gd`. Zmenšené snímky do sekcí jsou v `assets/img/sm/`.
-Změněný soubor se stejným jménem dostane v HTML `?v=...`, protože `/assets` se cachuje týden.
+Od 26. 12. 2026 web vypadá jako V2 hry: každá sekce je kus látky (`.patch--red`, `--navy`, `--kraft`…),
+kraj je ustřižený zoubkovými nůžkami a sešitý, navigace má zip, který ukazuje, kolik stránky je
+za tebou. Písma (`hush_cut`, `hush_text`), textury, samolepky, postavy i videa jsou ze hry a leží
+v `/assets/v2`. Vznikají v repu hry ve složce `v2/tools`:
+
+- úvodní smyčka na šířku a na výšku, kočka a loutky na průhledném pozadí: `web_hero.gd`
+  (`--layout=web_wide|web_tall`, `--cat`, `--puppets`),
+- osm scének ze hry: `web_scenes.sh film SNÍMKY scéna…`, smyčky a GIFy pro Steam `web_encode.sh`,
+- samolepky smyslů a nástrojů: `render_ui_icons.gd --size=384`, fotky míst `render_postcards.gd --width=`.
+
+Stránka si hraje: posuvník „Jak nahlas to řekne?“ má dosahy ze hry (šepot 3, řeč 9, křik 13)
+a kdo scrolluje moc rychle, na toho nejvýš dvakrát za návštěvu vykoukne kočka. S omezenými
+animacemi v systému se nic nehýbe.
+
+Trailer na stránce není, protože ukazuje starou podobu hry. Přehrávač v `main.js` zůstal: až bude
+trailer z V2, stačí vrátit tlačítko s `data-trailer` a `<div class="lightbox" id="trailer" hidden>`.
+Staré obrázky a videa v `assets/img`, `assets/video` a `assets/press` (mimo `v2`) stránka nepoužívá.
+
+Demo ke stažení je pořád verze před předělávkou, píše to rámeček u tlačítek a otázka v dotazech.
+Až vyjde demo z V2, obojí smazat.
 
 ## Lokální náhled
 

@@ -4,14 +4,14 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<script src="/config.js"></script>
-	<title>Hush Heist: Steal the loot. Watch your mouth.</title>
+	<title>Hush Heist: The heist where the guard hears every word you say</title>
 	<!-- Interní playtest: vyhledávače stránku neindexují (sdílení odkazu funguje). Při přepnutí na coming soon smazat a vrátit Sitemap do robots.txt. -->
 	<meta name="robots" content="noindex">
-	<meta name="description" content="A heist party game with proximity voice chat for 2–7 players. Thieves rob a building at night while the guard (a friend or the computer) watches them through cameras, microphones and a drone. Whatever you say near a mic, the guard hears too. Internal playtest: demo for Windows and Mac.">
-	<meta name="theme-color" content="#0a0d13">
-	<link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
-	<link rel="icon" href="/favicon.ico" sizes="48x48">
-	<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+	<meta name="description" content="A heist for 2–7 friends where the guard hears what you say. You're knitted thieves the size of a hand, robbing toy houses in a dark apartment. Whisper, grab the loot and get out before the cat comes.">
+	<meta name="theme-color" content="#2a1e30">
+	<link rel="icon" href="/favicon.ico?v=v2" sizes="48x48">
+	<link rel="icon" href="/assets/img/icon-192.png?v=v2" type="image/png" sizes="192x192">
+	<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png?v=v2">
 	<link rel="canonical" href="https://startheist.com/en">
 	<link rel="alternate" hreflang="cs" href="https://startheist.com/">
 	<link rel="alternate" hreflang="en" href="https://startheist.com/en">
@@ -19,697 +19,520 @@
 
 	<meta property="og:type" content="website">
 	<meta property="og:url" content="https://startheist.com/en">
-	<meta property="og:title" content="Hush Heist: Steal the loot. Watch your mouth.">
-	<meta property="og:description" content="A heist party game for 2–7 friends with proximity voice: thieves vs. the guard. Sneak in, haul the loot on rubber arms, but every word near a mic goes straight to the guard. Free demo for Windows and Mac.">
-	<meta property="og:image" content="https://startheist.com/assets/img/share.jpg?v=cs3">
+	<meta property="og:site_name" content="Hush Heist">
+	<meta property="og:title" content="Hush Heist: Keep your voice down.">
+	<meta property="og:description" content="A heist for 2–7 friends where the guard hears what you say. You're knitted thieves the size of a hand, robbing toy houses in a dark apartment. Whisper, grab the loot and get out before the cat comes.">
+	<meta property="og:image" content="https://startheist.com/assets/v2/img/share.jpg">
 	<meta property="og:image:width" content="1200">
 	<meta property="og:image:height" content="630">
+	<meta property="og:image:alt" content="Three knitted thieves on a shelf at night, a giant ginger cat with wide open eyes right behind them.">
 	<meta property="og:locale" content="en_US">
 	<meta property="og:locale:alternate" content="cs_CZ">
 	<meta name="twitter:card" content="summary_large_image">
-	<meta name="twitter:image" content="https://startheist.com/assets/img/share.jpg?v=cs3">
-	<meta property="og:site_name" content="Hush Heist">
-	<meta property="og:image:alt" content="Three thieves in striped sweaters wave next to their open van at night.">
-	<meta name="twitter:title" content="Hush Heist: Steal the loot. Watch your mouth.">
-	<meta name="twitter:description" content="A heist party game for 2–7 friends with proximity voice: thieves vs. the guard. Sneak in, haul the loot on rubber arms, but every word near a mic goes straight to the guard. Free demo for Windows and Mac.">
-	<meta name="twitter:image:alt" content="Three thieves in striped sweaters wave next to their open van at night.">
-	<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Hush Heist", "url": "https://startheist.com/en", "inLanguage": "en", "description": "A heist party game for 2–7 friends with proximity voice: thieves vs. the guard. Sneak in, haul the loot on rubber arms, but every word near a mic goes straight to the guard. Free demo for Windows and Mac.", "image": "https://startheist.com/assets/img/share.jpg?v=cs3", "genre": ["Party", "Heist", "Asymmetric multiplayer"], "gamePlatform": ["Windows", "macOS"], "operatingSystem": "Windows, macOS", "applicationCategory": "Game", "playMode": ["MultiPlayer", "CoOp"], "numberOfPlayers": {"@type": "QuantitativeValue", "minValue": 2, "maxValue": 7}}</script>
+	<meta name="twitter:title" content="Hush Heist: Keep your voice down.">
+	<meta name="twitter:description" content="A heist for 2–7 friends where the guard hears what you say. You're knitted thieves the size of a hand, robbing toy houses in a dark apartment. Whisper, grab the loot and get out before the cat comes.">
+	<meta name="twitter:image" content="https://startheist.com/assets/v2/img/share.jpg">
+	<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Hush Heist", "url": "https://startheist.com/en", "inLanguage": "en", "description": "A heist for 2–7 friends where the guard hears what you say. You're knitted thieves the size of a hand, robbing toy houses in a dark apartment. Whisper, grab the loot and get out before the cat comes.", "image": "https://startheist.com/assets/v2/img/share.jpg", "genre": ["Party", "Heist", "Asymmetric multiplayer"], "gamePlatform": ["Windows", "macOS"], "operatingSystem": "Windows, macOS", "applicationCategory": "Game", "playMode": ["MultiPlayer", "CoOp"], "numberOfPlayers": {"@type": "QuantitativeValue", "minValue": 2, "maxValue": 7}}</script>
 
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
-	<link rel="preload" as="image" href="/assets/img/hero_en.jpg?v=cs3" media="(min-aspect-ratio: 3/4)">
-	<link rel="preload" as="image" href="/assets/img/hero_tall_en.jpg?v=cs3" media="(max-aspect-ratio: 3/4)">
-	<link rel="stylesheet" href="/styles.css">
+	<link rel="preload" as="font" type="font/woff" href="/assets/v2/fonts/hush_cut.woff" crossorigin>
+	<link rel="preload" as="font" type="font/woff" href="/assets/v2/fonts/hush_text.woff" crossorigin>
+	<link rel="preload" as="image" href="/assets/v2/img/hero.jpg" media="(min-aspect-ratio: 1/1)">
+	<link rel="preload" as="image" href="/assets/v2/img/hero_tall.jpg" media="(max-aspect-ratio: 1/1)">
+	<link rel="stylesheet" href="/styles.css?v=v2">
 </head>
-<body>
+<body id="top">
 	<a class="skip" href="#o-hre">Skip to content</a>
 
 	<header class="nav" id="nav">
 		<div class="nav__inner">
 			<a class="nav__brand" href="#top" aria-label="Hush Heist, back to top">
-				<img src="/assets/img/logo.png" alt="Hush Heist" width="122" height="48">
+				<picture><source srcset="/assets/v2/ui/logo.avif" type="image/avif"><img src="/assets/v2/ui/logo.png" alt="Hush Heist" width="73" height="44"></picture>
 			</a>
+			<button class="nav__toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
 			<nav class="nav__links" id="nav-links" aria-label="Main">
 				<a href="#hlas">Voice</a>
 				<a href="#ruce">Rubber arms</a>
-				<a href="#pady">Falls</a>
 				<a href="#ochranka">The guard</a>
+				<a href="#kocka">The cat</a>
 				<a href="#hospoda">The pub</a>
 				<a href="#mista">Places</a>
-				<a href="#stahnout">How to play</a>
+				<a href="#faq">FAQ</a>
 			</nav>
-			<div class="lang" role="group" aria-label="Language / Jazyk">
-				<a href="/en" hreflang="en" aria-current="true" data-lang="en">EN</a>
-				<a href="/" hreflang="cs" lang="cs" data-lang="cs">CZ</a>
-			</div>
-			<a class="btn btn--gold btn--sm nav__cta if-playtest" href="#stahnout">Get the demo</a>
-			<a class="btn btn--steam btn--sm nav__cta if-soon" href="#stahnout" data-steam>On Steam</a>
-			<button class="nav__toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
-				<span></span><span></span><span></span>
-			</button>
+			<a class="nav__lang" href="/" hreflang="cs" lang="cs" data-lang="cs" aria-label="Česká verze">CZ</a>
+			<a class="btn if-playtest" href="#stahnout">Get the demo</a>
+			<a class="btn btn--steam if-soon" data-steam href="#stahnout">Wishlist</a>
 		</div>
+		<div class="zip" aria-hidden="true"><span class="zip__open"></span><span class="zip__pull"><img src="/assets/v2/ui/zip_slider.avif" alt="" width="168" height="120"><img src="/assets/v2/ui/zip_pull.avif" alt="" width="72" height="196"></span></div>
 	</header>
 
-	<main id="top">
-		<!-- Hero: gameplay cut styled as security camera footage (portrait on phones) -->
+	<main>
 		<section class="hero">
-			<div class="hero__media" aria-hidden="true">
+			<div class="hero__media">
 				<picture>
-					<source media="(max-aspect-ratio: 3/4)" srcset="/assets/img/hero_tall_en.jpg?v=cs3">
-					<img src="/assets/img/hero_en.jpg?v=cs3" alt="" width="1600" height="900" fetchpriority="high">
+					<source srcset="/assets/v2/img/hero_tall.jpg" media="(max-aspect-ratio: 1/1)">
+					<img src="/assets/v2/img/hero.jpg" alt="Three knitted thieves in striped sweaters on a shelf. One shushes you, another has a friend's hand over his mouth. A giant cat sits right behind them, staring." width="1760" height="990" fetchpriority="high">
 				</picture>
-				<video class="hero__video" muted loop playsinline preload="none" data-wide="/assets/video/hero_en.mp4?v=cs3" data-tall="/assets/video/hero_tall_en.mp4?v=cs3"></video>
-				<div class="hero__shade"></div>
-				<div class="scanlines"></div>
-				<div class="cctv cctv--hero">
-					<span class="cctv__rec"><i></i>REC</span>
-					<span class="cctv__cam">CAM 04</span>
-					<span class="cctv__time" data-clock>WED 23:47:12</span>
-					<span class="cctv__corner cctv__corner--tl"></span>
-					<span class="cctv__corner cctv__corner--tr"></span>
-					<span class="cctv__corner cctv__corner--bl"></span>
-					<span class="cctv__corner cctv__corner--br"></span>
-				</div>
+				<video class="hero__video" muted loop playsinline preload="none" aria-hidden="true" data-wide="/assets/v2/video/hero.mp4" data-tall="/assets/v2/video/hero_tall.mp4"></video>
 			</div>
-			<div class="hero__content">
-				<div class="hero__top">
-					<img class="hero__logo" src="/assets/img/logo.png" alt="Hush Heist" width="420" height="164">
-					<p class="stamp if-playtest"><b>Internal playtest</b><small>invite only demo</small></p>
-					<p class="stamp stamp--soon if-soon"><b>Coming soon to Steam</b><small>wishlist it now</small></p>
+			<div class="hero__body">
+				<picture><source srcset="/assets/v2/ui/logo.avif" type="image/avif"><img class="hero__logo" src="/assets/v2/ui/logo.png" alt="Hush Heist" width="760" height="460"></picture>
+				<h1>The heist where the guard hears every word you say.</h1>
+				<p class="lead">You're knitted thieves the size of a hand, robbing toy houses in a dark apartment. Whisper, grab the loot and get out before the cat comes.</p>
+				<div class="hero__cta">
+					<a class="btn btn--steam if-soon" data-steam href="#stahnout">Wishlist on Steam</a>
+					<a class="btn if-playtest" href="#stahnout">Get the free demo</a>
+					<a class="btn btn--plain" href="#hlas">See when they hear you</a>
 				</div>
-				<h1 class="hero__title">Steal the loot.<span>Watch your mouth.</span></h1>
-				<p class="hero__lead">A crew of thieves robs a building at night. The guard watches them through cameras, microphones and a drone with a taser. Thieves hear each other by distance, but <b>whatever you say near a mic, the guard hears too.</b></p>
-				<div class="hero__actions">
-					<a class="btn btn--gold btn--lg if-playtest" data-dl href="https://github.com/Matyhead/startheist-web/releases/latest/download/HushHeist-demo.zip">
-						<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" /></svg>
-						<span class="btn__text">Download the demo (playtest)<small data-os-label data-win="for Windows, free" data-mac="for Mac, free">for Windows, free</small></span>
-					</a>
-					<a class="btn btn--steam btn--lg if-soon" data-steam href="#stahnout">
-						<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5l-1.2-1.1C6.2 15.3 3.5 12.8 3.5 9.6A4.6 4.6 0 0 1 8.1 5c1.5 0 2.9.7 3.9 1.8A5.1 5.1 0 0 1 15.9 5a4.6 4.6 0 0 1 4.6 4.6c0 3.2-2.7 5.7-7.3 9.8z" /></svg>
-						<span class="btn__text">Wishlist on Steam<small>coming soon</small></span>
-					</a>
-					<button class="btn btn--ghost btn--lg" type="button" data-trailer>
-						<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor" /></svg>
-						Watch the trailer
-					</button>
-				</div>
-				<p class="hero__alt if-playtest">Other system? <a data-dl-alt data-win="Windows version" data-mac="Mac version" href="https://github.com/Matyhead/startheist-web/releases/latest/download/HushHeist-mac.zip">Mac version</a>. It runs through Steam, see the <a href="#stahnout">tester guide</a>.</p>
-				<p class="hero__alt if-soon">The playtest demo is still available: <a href="#stahnout">Windows and Mac</a></p>
-				<p class="hero__phone">It plays on a Windows PC or a Mac. <button class="linkbtn" type="button" data-share>Send yourself the link</button> and grab the demo there.</p>
-				<dl class="specs">
-					<div><dt>Players</dt><dd>2 to 7</dd></div>
-					<div><dt>Round</dt><dd>calm, then 7 min until SWAT</dd></div>
-					<div><dt>Guard</dt><dd>a friend or the computer</dd></div>
-					<div><dt>Platforms</dt><dd>Windows and Mac, via Steam</dd></div>
-				</dl>
-			</div>
-			<a class="hero__scroll" href="#o-hre" aria-label="Scroll down to the pitch"><span></span></a>
-		</section>
-
-		<div class="tape" aria-hidden="true">
-			<div class="tape__track">
-				<span>CAUTION<i></i>MICROPHONES IN USE<i></i>NO TALKING NEAR THE MIC<i></i>WET FLOOR<i></i>DAYS WITHOUT A ROBBERY: 0<i></i>CAUTION<i></i>MICROPHONES IN USE<i></i>NO TALKING NEAR THE MIC<i></i>WET FLOOR<i></i>DAYS WITHOUT A ROBBERY: 0<i></i></span>
-				<span>CAUTION<i></i>MICROPHONES IN USE<i></i>NO TALKING NEAR THE MIC<i></i>WET FLOOR<i></i>DAYS WITHOUT A ROBBERY: 0<i></i>CAUTION<i></i>MICROPHONES IN USE<i></i>NO TALKING NEAR THE MIC<i></i>WET FLOOR<i></i>DAYS WITHOUT A ROBBERY: 0<i></i></span>
-			</div>
-		</div>
-
-		<!-- The pitch: three sentences and the trailer -->
-		<section class="section" id="o-hre">
-			<div class="wrap">
-				<div class="section__head section__head--center reveal">
-					<p class="eyebrow">The pitch</p>
-					<h2 class="h2">A heist where <em>your own mouth</em> gives you away</h2>
-				</div>
-				<div class="trio">
-					<article class="trio__card trio__card--gold reveal">
-						<h3>Thieves steal</h3>
-						<p>At night they break into a department store, villa, museum, bank, casino or TV station. They steal in peace until a camera spots them, the drone tases someone or someone ends up in the cell. Then SWAT is on its way and the crew has seven minutes to drive off with the loot.</p>
-					</article>
-					<article class="trio__card trio__card--blue reveal">
-						<h3>The guard watches</h3>
-						<p>Sits in the office at the cameras, listens to the mics, locks doors, kills the lights and hunts thieves with a taser drone. A friend guards, and if nobody wants to, the computer does.</p>
-					</article>
-					<article class="trio__card trio__card--red reveal">
-						<h3>Your mouth snitches</h3>
-						<p>Thieves hear each other by distance, as if they stood side by side. But whatever you say under a mic, the guard hears too. One loud “the safe's over here!” is all it takes.</p>
-					</article>
-				</div>
-				<button class="trailer-card reveal" type="button" data-trailer aria-label="Play the Hush Heist trailer (60 seconds, with sound)">
-					<img src="/assets/img/trailer.jpg?v=4" alt="" loading="lazy" width="1600" height="900">
-					<span class="trailer-card__play"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l15 8-15 8z" /></svg></i></span>
-					<span class="trailer-card__meta">1:00</span>
-				</button>
+				<p class="hero__facts">2–7 players · online · proximity voice chat · Windows and Mac</p>
 			</div>
 		</section>
 
-		<!-- Voice and eavesdropping -->
-		<section class="section section--panel" id="hlas">
-			<div class="wrap">
-				<div class="feature">
-					<div class="reveal">
-						<p class="eyebrow eyebrow--red">Voice and bugs</p>
-						<h2 class="h2">Whisper. <em class="red">The guard is listening.</em></h2>
-						<p class="lead">Whisper in your partner's ear or yell across the whole floor. Your voice carries by distance, like in a real building. But there are mics in the ceiling, and whatever is said near them, the guard hears word for word.</p>
-						<ul class="points points--red">
-							<li><b>Talk in the game, not on Discord.</b> The guard only hears in-game voice, and that's the whole point.</li>
-							<li><b>Walls and closed doors muffle your voice,</b> an alarm drowns it out completely.</li>
-							<li><b>Mics pick up running too,</b> the crowbar, a smashed vase and heavy things being dragged. The guard sees which one is blinking on the map.</li>
-							<li><b>The radio on B</b> carries your voice to the whole crew, wherever they are. But now and then the guard picks it up.</li>
-							<li><b>The jammer</b> floods nearby mics with static for a while. The cameras still see you.</li>
-							<li><b>Sprinting leaves you out of breath</b> and the mic hears you panting.</li>
-							<li><b>Helium from a balloon:</b> twenty seconds of cartoon voice. Everyone hears it, the guard included.</li>
-							<li><b>Got caught?</b> Yell at the guard through the cell glass. You hear each other, so you can try talking the guard into a bribe.</li>
-						</ul>
-					</div>
-					<figure class="ev reveal">
-						<div class="ev__frame ev__frame--square">
-							<video data-src="/assets/video/talk.mp4?v=cs4" muted loop playsinline preload="none" data-poster="/assets/img/talk.jpg?v=cs4" aria-label="Two thieves talk in a corridor right under a ceiling microphone; its light glows red while they talk"></video>
-							<span class="mic" aria-hidden="true"><i></i><i></i><i></i></span>
-							<p class="heard" aria-hidden="true"><span class="heard__bars"><i></i><i></i><i></i><i></i><i></i></span><span class="heard__text">GUARD OFFICE HEARS: <b>“Hey, the safe's over here!”</b></span></p>
-						</div>
-					</figure>
-				</div>
-			</div>
-		</section>
-
-		<!-- Rubber arms and carrying in pairs -->
-		<section class="section" id="ruce">
-			<div class="wrap">
-				<div class="feature feature--flip">
-					<div class="reveal">
-						<p class="eyebrow">Rubber arms and two-person carries</p>
-						<h2 class="h2">Rubber arms. <em>A safe for two.</em></h2>
-						<p class="lead">You hold loot in palms glued to its sides. Walk away from it and your arms stretch, thin out and squeak like rubber. Go too far and they snap. The mics hear the slap, and your arms flop on the floor for a few seconds.</p>
-						<ul class="points">
-							<li><b>Statue, safe, golden JACKPOT machine:</b> you can't budge them alone. Two of you can, until everyone pulls a different way.</li>
-							<li><b>A TV goes faster with two</b> and every extra carrier helps.</li>
-							<li><b>Small things go in your four pockets,</b> big ones in your hands on a spring. They bump into walls, and the heavier they are, the slower you walk.</li>
-							<li><b>You can grab and throw almost anything:</b> armchairs, plants, mannequins, clothes racks. Doors and drawers are pulled by hand.</li>
-						</ul>
-					</div>
-					<figure class="ev reveal">
-						<div class="ev__frame">
-							<video data-src="/assets/video/stretch_en.mp4?v=cs3" muted loop playsinline preload="none" data-poster="/assets/img/stretch_en.jpg?v=cs3" aria-label="A thief pulls a bronze statue alone and his arms stretch"></video>
-						</div>
-					</figure>
-				</div>
-				<div class="bento">
-					<figure class="ev ev--wide reveal">
-						<div class="ev__frame">
-							<video data-src="/assets/video/museum.mp4" muted loop playsinline preload="none" data-poster="/assets/img/museum.jpg" aria-label="A thief walks away from a statue in a museum and his rubber arms stretch across the hall"></video>
-						</div>
-					</figure>
-					<figure class="ev reveal">
-						<div class="ev__frame">
-							<video data-src="/assets/video/carry.mp4?v=cs3" muted loop playsinline preload="none" data-poster="/assets/img/carry.jpg?v=cs3" aria-label="First-person view of a thief carrying a TV in rubber arms"></video>
-						</div>
-					</figure>
-				</div>
-			</div>
-		</section>
-
-		<!-- Physics falls -->
-		<section class="section section--panel" id="pady">
-			<div class="wrap">
-				<div class="section__head reveal">
-					<p class="eyebrow">Physics falls</p>
-					<h2 class="h2">Every fall is <em>real physics</em></h2>
-					<p class="lead">Slip on a banana peel, step into foam from a smashed extinguisher, get hit by a thrown chair or the drone's taser. Your body flies wherever the hit sends it and tumbles all the way down the stairs. Then you get up and pretend nothing happened.</p>
-				</div>
-				<div class="bento">
-					<figure class="ev ev--wide reveal">
-						<div class="ev__frame">
-							<video data-src="/assets/video/stairs.mp4?v=cs3" muted loop playsinline preload="none" data-poster="/assets/img/stairs.jpg?v=cs3" aria-label="A thief ragdolls down the stairs"></video>
-						</div>
-					</figure>
-					<figure class="ev reveal">
-						<div class="ev__frame">
-							<video data-src="/assets/video/slip.mp4?v=k3" muted loop playsinline preload="none" data-poster="/assets/img/slip.jpg?v=k3" aria-label="A thief slips on a banana peel and bounces off a bucket"></video>
-						</div>
-					</figure>
-					<figure class="ev reveal">
-						<div class="ev__frame">
-							<video data-src="/assets/video/knock_en.mp4?v=cs3" muted loop playsinline preload="none" data-poster="/assets/img/knock_en.jpg?v=cs3" aria-label="A thief throws a chair across the pub and knocks a friend down"></video>
-						</div>
-					</figure>
-					<div class="ev ev--wide reveal">
-						<ul class="points points--red" style="margin:0">
-							<li><b>You go down from</b> a banana, a wet floor, a thrown chair, bottle or ball, a proper shove, the taser and big drops (off the top of a ladder or jumping into the stairwell from upstairs).</li>
-							<li><b>A cushion or a rubber duck</b> won't knock you over. At night, though, thrown loot will drop your partner, so watch where you aim.</li>
-							<li><b>The whole crew sees the same fall,</b> online too. And if it's embarrassing enough, it makes the papers.</li>
-						</ul>
-					</div>
-				</div>
-			</div>
-		</section>
-
-		<!-- The guard -->
-		<section class="section section--blue" id="ochranka">
-			<div class="wrap">
-				<div class="feature">
-					<div class="reveal">
-						<p class="eyebrow eyebrow--blue">The guard</p>
-						<h2 class="h2">Cameras, mics <em class="blue">and a taser drone</em></h2>
-						<p class="lead">One player guards from an office they can't leave. During the day they get ninety seconds to place cameras, mics and motion sensors on the map. At night they watch the screens, listen and strike.</p>
-						<p class="lead" style="margin-top:14px">The guard wins by locking every thief in the cell, or if the crew doesn't get away with the target amount.</p>
-					</div>
-					<figure class="ev reveal">
-						<div class="ev__frame">
-							<video data-src="/assets/video/stun.mp4" muted loop playsinline preload="none" data-poster="/assets/img/stun.jpg" aria-label="The guard's drone flies down a corridor and tasers a thief"></video>
-						</div>
-					</figure>
-				</div>
-				<div class="kit">
-					<article class="kit__item reveal">
-						<h3>Cameras and sensors</h3>
-						<p>A camera that sees a thief for more than a moment calls SWAT, though not in the first 40 seconds of the night. A sensor reports anyone who isn't sneaking, but it only alerts the guard.</p>
-					</article>
-					<article class="kit__item reveal">
-						<h3>Microphones</h3>
-						<p>They hear voices, running and crashes. The one where something is happening blinks on the map. They never call SWAT themselves, they only alert the guard.</p>
-					</article>
-					<article class="kit__item reveal">
-						<h3>Locks and alarm</h3>
-						<p>Click a door to lock it. An alarm deafens the thieves in the room and flips their controls inside out.</p>
-					</article>
-					<article class="kit__item reveal">
-						<h3>Lights out</h3>
-						<p>A room goes dark for 25 seconds and cameras can barely see. Whoever turns on a headlamp lights up like a beacon.</p>
-					</article>
-					<article class="kit__item reveal">
-						<h3>Taser drone</h3>
-						<p>FPV goggles, momentum and a battery. It flies through hatches above doors and loses signal outside. And if it crashes, the thieves will steal it.</p>
-					</article>
-					<article class="kit__item reveal">
-						<h3>PA and the cell</h3>
-						<p>The guard talks into any room through the ceiling speaker. A taser hit or a thief in the cell calls SWAT. Partners can break the caught ones out.</p>
-					</article>
-				</div>
-
-				<div class="feature feature--flip" style="margin-top:clamp(56px,7vw,96px)">
-					<div class="reveal">
-						<p class="eyebrow">The guard hits the lights</p>
-						<h3 class="h2" style="font-size:clamp(34px,4.4vw,56px)">Darkness hides you. <em>Your headlamp doesn't.</em></h3>
-						<ul class="points">
-							<li><b>In the dark</b> a camera only spots you up close. But you can't see the loot.</li>
-							<li><b>Headlamp on L</b> lights the way. Your partners, the cameras and the drone all see its beam.</li>
-							<li><b>In a storm</b> lightning kills the lights too, and thunder drowns out noise and voices at the mics.</li>
-						</ul>
-					</div>
-					<figure class="ev reveal">
-						<div class="ev__frame ev__frame--glow">
-							<video data-src="/assets/video/dark.mp4?v=cs3" muted loop playsinline preload="none" data-poster="/assets/img/dark.jpg?v=cs3" aria-label="The guard turns off the lights in the casino hall and two thieves switch on their headlamps"></video>
-						</div>
-					</figure>
-				</div>
-
-				<div class="robot reveal">
-					<div>
-						<p class="robot__name">WATCHMAN SYSTEM 3000</p>
-						<h3>Only two or three of you? The computer guards.</h3>
-						<p class="lead">If nobody climbs into the bin at the pub, the computer takes over as the guard. It has the same cameras, mics, locks and drone as a human, so the whole crew can steal, even just the two of you.</p>
-						<ul class="points points--blue">
-							<li><b>It hears what you say near a mic,</b> locks doors, sounds the alarm and kills the lights.</li>
-							<li><b>The autopilot drone</b> follows noise, turns toward anyone it spots and searches the neighbouring rooms.</li>
-							<li><b>It scales with your crew:</b> softer on a lone thief, toughest on three or more.</li>
-						</ul>
-					</div>
-					<figure class="ev">
-						<div class="ev__frame">
-							<video data-src="/assets/video/auto_drone_en.mp4?v=cs3" muted loop playsinline preload="none" data-poster="/assets/img/auto_drone_en.jpg?v=cs3" aria-label="The computer guard's drone flies down a corridor and stuns a thief"></video>
-						</div>
-					</figure>
-				</div>
-
-				<h3 class="subhead reveal">Against all that, every thief gets one tool</h3>
-				<p class="reveal">The crew has to cover for each other. Hover over a clip to see the tool in action.</p>
-				<div class="tools">
-					<article class="tool reveal">
-						<div class="ev__frame"><video data-src="/assets/video/tool_spray_en.mp4?v=cs3" muted loop playsinline preload="none" data-poster="/assets/img/tool_spray_en.jpg?v=cs3" aria-label="Spray paint covers a camera"></video></div>
-						<h3>Spray paint <span>3 uses</span></h3>
-						<p>Blacks out a camera or sensor. The guard stares at darkness.</p>
-					</article>
-					<article class="tool reveal">
-						<div class="ev__frame"><video data-src="/assets/video/tool_jammer_en.mp4?v=cs3" muted loop playsinline preload="none" data-poster="/assets/img/tool_jammer_en.jpg?v=cs3" aria-label="A jammer silences a microphone"></video></div>
-						<h3>Jammer <span>2 uses</span></h3>
-						<p>Nearby mics hear nothing but static for a while.</p>
-					</article>
-					<article class="tool reveal">
-						<div class="ev__frame"><video data-src="/assets/video/tool_crowbar_en.mp4?v=cs3" muted loop playsinline preload="none" data-poster="/assets/img/tool_crowbar_en.jpg?v=cs3" aria-label="A crowbar pries a door open"></video></div>
-						<h3>Crowbar <span>unlimited</span></h3>
-						<p>Doors, windows and display cases. Fast, but very loud.</p>
-					</article>
-					<article class="tool reveal">
-						<div class="ev__frame"><video data-src="/assets/video/tool_cutter_en.mp4?v=cs3" muted loop playsinline preload="none" data-poster="/assets/img/tool_cutter_en.jpg?v=cs3" aria-label="A glass cutter cuts a display case"></video></div>
-						<h3>Glass cutter <span>unlimited</span></h3>
-						<p>Cut a hole in the glass by hand. Quiet, but slower.</p>
-					</article>
-				</div>
-			</div>
-		</section>
-
-		<!-- The pub as the lobby -->
-		<section class="section section--night" id="hospoda">
-			<div class="wrap">
-				<div class="feature">
-					<div class="reveal">
-						<p class="eyebrow">The lobby is a pub</p>
-						<h2 class="h2">The Golden <em>Crook</em></h2>
-						<p class="lead">No menu full of buttons. Before the job, the crew runs around a 90s dive bar, throws bottles and chairs at each other and argues about who to rob tonight.</p>
-						<ul class="points">
-							<li><b>Whoever climbs into the bin is the guard.</b> Feel free to shove someone in. An empty bin means the computer guards.</li>
-							<li><b>You pick the job by throwing a knife</b> into its photo on the boss's board. Most knives wins.</li>
-							<li><b>The boss sets a quota for three jobs.</b> Make it: he celebrates and the next one is higher. Miss it: he throws you across the whole pub and you start from zero.</li>
-							<li><b>The crew's shared cash buys upgrades</b> at the boss's table: a better crowbar, longer arms, an extra pocket, a banana peel or a whoopee cushion. For every two upgrades, the insurance company buys the guard an extra piece of kit.</li>
-							<li><b>The mirror coat rack:</b> buy hats and glasses with your cut of the loot or your pay for guarding. The crew sees them at the pub, during the heist and in the paper.</li>
-						</ul>
-					</div>
-					<figure class="ev reveal">
-						<div class="ev__frame">
-							<img src="/assets/img/sm/pub_board_en.jpg?v=cs3" alt="Job board with three jobs, a night event and knives stuck in it" loading="lazy" width="960" height="540">
-						</div>
-					</figure>
-				</div>
-				<div class="bento" style="margin-top:clamp(44px,6vw,80px)">
-					<figure class="ev reveal">
-						<div class="ev__frame"><img src="/assets/img/sm/pub_bin_en.jpg?v=cs4" alt="A player in a guard's cap sits in the bin under a glowing GUARD sign" loading="lazy" width="960" height="540"></div>
-					</figure>
-					<figure class="ev reveal">
-						<div class="ev__frame"><img src="/assets/img/sm/boss_shop_en.jpg?v=cs3" alt="The boss's shop: a table of goods with price tags and the boss behind it" loading="lazy" width="960" height="540"></div>
-					</figure>
-					<figure class="ev reveal">
-						<div class="ev__frame"><img src="/assets/img/sm/pub_wardrobe_en.jpg?v=cs3" alt="A thief in a cowboy hat and sunglasses at the coat rack with a mirror" loading="lazy" width="960" height="540"></div>
-					</figure>
-				</div>
-				<p class="aside reveal">Also in the pub: pool, darts, a one-armed bandit, a jukebox, helium balloons, a photo booth with a polaroid, a “who stole the most” board and whisky at the bar. The third shot puts you on the floor.</p>
-			</div>
-		</section>
-
-		<!-- Places and night events -->
-		<section class="section" id="mista">
-			<div class="wrap">
-				<div class="section__head reveal">
-					<p class="eyebrow">Where to tonight</p>
-					<h2 class="h2">Six places. <em>Every night different.</em></h2>
-					<p class="lead">Koruna Department Store is tuned down to the last shelf. Villas, museums, banks, casinos and TV stations are built differently every time: different rooms, different loot, different locked doors. Some have two floors, and then you carry the safe down the stairs together.</p>
-				</div>
-				<div class="places">
-					<article class="place reveal">
-						<img src="/assets/img/stretch_en.jpg?v=cs3" alt="Department store gallery with a bronze statue" loading="lazy" width="960" height="540">
-						<div class="place__body">
-							<h3>Department store <span>1 floor</span></h3>
-							<p>Electronics, jewellery, a gallery with a statue and a rubber duck on display as art.</p>
-						</div>
-					</article>
-					<article class="place reveal">
-						<img src="/assets/img/sm/map_villa.jpg" alt="A golden toilet in the villa's bathroom" loading="lazy" width="960" height="540">
-						<div class="place__body">
-							<h3>Villa <span>1–2 floors</span></h3>
-							<p>A golden toilet in the bathroom, wine in the cellar and a bedroom safe upstairs.</p>
-						</div>
-					</article>
-					<article class="place reveal">
-						<img src="/assets/img/sm/map_museum.jpg" alt="Dinosaur hall with a skeleton and a skull" loading="lazy" width="960" height="540">
-						<div class="place__body">
-							<h3>Museum <span>1–2 floors</span></h3>
-							<p>A dinosaur skeleton, a sarcophagus with a mummy and a banana duct-taped to the wall for $12,000.</p>
-						</div>
-					</article>
-					<article class="place reveal">
-						<img src="/assets/img/sm/map_bank.jpg" alt="Bank vault with gold bars and a cage of cash" loading="lazy" width="960" height="540">
-						<div class="place__body">
-							<h3>Bank <span>1–2 floors</span></h3>
-							<p>A steel vault door with a dial: one turns, the other listens. Or take the vents. Inside, gold bars and a piggy bank labelled “emergency fund”.</p>
-						</div>
-					</article>
-					<article class="place reveal">
-						<img src="/assets/img/sm/map_casino.jpg" alt="Golden JACKPOT machine in the casino's VIP lounge" loading="lazy" width="960" height="540">
-						<div class="place__body">
-							<h3>Casino <span>1–2 floors</span></h3>
-							<p>Roulette, rows of slots and a golden JACKPOT for two. Grab a slot machine and it rings like a win, and the mic hears it.</p>
-						</div>
-					</article>
-					<article class="place reveal">
-						<img src="/assets/img/sm/map_studio_en.jpg?v=cs4" alt="Game show studio with a wheel of fortune" loading="lazy" width="960" height="540">
-						<div class="place__body">
-							<h3>TV station <span>1–2 floors</span></h3>
-							<p>A news studio with a two-person studio camera, a wheel of fortune, make-up room and one New Year's Eve 1996 tape in the archive.</p>
-						</div>
-					</article>
-				</div>
-				<div class="events reveal">
-					<div class="events__head">
-						<h3>Night events</h3>
-						<p>A job on the board can come with an event. It's on the card, so you know what you're getting into.</p>
-					</div>
-					<ul class="events__list">
-						<li><b>Storm</b>Lightning kills a room's lights, thunder drowns voices at the mics.</li>
-						<li><b>Auditors</b>Valuables worth half as much again, the guard gets more cameras.</li>
-						<li><b>Broken AC</b>Vents rattle into the mics, a few windows are open.</li>
-						<li><b>Sleepy guard</b>Cameras report slower, the drone has a weaker battery.</li>
-						<li><b>Wet floor</b>The cleaner just mopped. Run on it and you slip.</li>
-						<li><b>Open house</b>Inner doors wide open, but more sensors.</li>
-					</ul>
-				</div>
-			</div>
-		</section>
-
-		<!-- Newspaper and clips -->
-		<section class="section section--paper" id="noviny">
-			<div class="wrap news">
+		<!-- O co jde -->
+		<section class="patch" id="o-hre">
+			<div class="wrap plan">
 				<div class="reveal">
-					<p class="news__mast">The Grapevine, morning edition</p>
-					<h2 class="news__title">In the morning you make the papers</h2>
-					<p class="news__lead">Every round ends with the front page of The Grapevine tabloid: how much you stole, what you broke, who slipped, who stole the drone and whether the boss fired you. <b>Instead of a photo, it plays a clip of the night's most embarrassing moment.</b></p>
-					<p class="news__note">The <b>SAVE VIDEO</b> button saves that moment as a GIF to your Pictures folder, ready to share. Under the paper everyone hears everyone, the guard and the caught ones too, so that's where you sort out who blew it. Then the host hits <b>REMATCH</b> and you go again, usually with a different guard.</p>
+					<h2 class="big">Keep your voice down.</h2>
+					<p class="lead">It's night in an ordinary apartment. In the attic, on a desk and under a lemon tree stand little houses made of toy bricks, old books and a picnic basket. There's treasure inside: a smartphone, a chess queen, Grandma's sugar bowl.</p>
+					<p class="lead">One of you plays the guard. The guard can't leave the office, but <b>the house is on their side</b>. It has eyes on the walls, ears on the ceilings and noses that smell anyone in a hurry.</p>
+					<p class="lead">So whatever you do, don't stand under an ear and say “the piggy bank is right here”.</p>
 				</div>
-				<figure class="news__paper reveal">
-					<video data-src="/assets/video/news_en.mp4?v=cs3" muted loop playsinline preload="none" data-poster="/assets/img/news_en.jpg?v=cs3" aria-label="The Grapevine front page with a clip of the blunder"></video>
+				<div class="sheet reveal">
+					<h3 class="mid">The plan for tonight</h3>
+					<ol>
+						<li>In the pub, <b>throw a knife at the job</b> you want. Whoever wants to guard climbs into the bin.</li>
+						<li>The guard places eyes, ears and noses around the house. Meanwhile you <b>pick your tools</b>.</li>
+						<li>You arrive in a shoebox. <b>Steal and whisper.</b></li>
+						<li>Somebody blows it and <b>the cat wakes up</b>. You have a few minutes.</li>
+						<li>Into the van, doors shut, gone. Whoever stays outside becomes her new toy.</li>
+					</ol>
+				</div>
+			</div>
+		</section>
+
+		<!-- Hlas -->
+		<section class="patch patch--navy" id="hlas">
+			<div class="wrap">
+				<div class="split">
+					<div class="reveal">
+						<h2 class="big">Your voice gives you away.</h2>
+						<ul class="facts">
+							<li>Friends hear you <b>by distance</b>, and walls muffle you.</li>
+							<li>Need the whole crew? Use the <b>tin can on a string</b>. But the guard may be listening in.</li>
+							<li>No mic? Type it and your puppet <b>mumbles it out loud</b>.</li>
+							<li>Talk in game, not on Discord. The guard only hears in-game voice.</li>
+						</ul>
+					</div>
+					<figure class="scene reveal">
+						<video muted loop playsinline preload="none" width="1280" height="720" data-src="/assets/v2/video/whisper.mp4" data-poster="/assets/v2/img/whisper.jpg" aria-label="A thief talks under an ear on the ceiling and the ear turns toward him."></video>
+						<figcaption>The ear on the ceiling is listening. Talk under it and the guard hears you too.</figcaption>
+					</figure>
+				</div>
+				<div class="ear reveal" id="zkouska">
+					<div class="ear__top">
+						<h3 class="mid">How loudly does he say it?</h3>
+						<p class="ear__say" id="ear-say" aria-live="polite">A whisper. The ear has no idea.</p>
+					</div>
+					<div class="ear__stage" id="ear-stage" aria-hidden="true">
+						<span class="ear__reach"></span>
+						<span class="ear__bubble">The piggy bank is right here.</span>
+						<img class="ear__icon" src="/assets/v2/ui/i_ear.avif" alt="" width="186" height="268" loading="lazy">
+						<img class="ear__thief" data-mood="quiet" src="/assets/v2/ui/thief_shush.avif" alt="" width="287" height="760" loading="lazy">
+						<img class="ear__thief is-off" data-mood="loud" src="/assets/v2/ui/thief_scared.avif" alt="" width="540" height="760" loading="lazy">
+					</div>
+					<div class="ear__tape" aria-hidden="true"><span>0</span><span></span><span>2</span><span></span><span>4</span><span></span><span>6</span><span></span><span>8</span><span></span><span>10</span><span></span><span>12 steps</span><span></span></div>
+					<label class="ear__slider"><span>whisper</span><input id="ear-range" type="range" min="0" max="100" value="0" aria-label="Loudness: from a whisper to a shout"><span>shout</span></label>
+				</div>
+			</div>
+		</section>
+
+		<!-- Smysly domu -->
+		<section class="patch patch--red" id="smysly">
+			<div class="wrap">
+				<div class="head reveal">
+					<h2 class="big">The house has senses.</h2>
+					<p class="lead">The guard places them before dark, wherever they like. You find out where when one of them sees, hears or smells you.</p>
+				</div>
+				<ul class="senses">
+					<li class="reveal"><img src="/assets/v2/ui/i_eye.avif" alt="" width="180" height="256" loading="lazy"><h3 class="small">The eye</h3><p>Watches a room from the wall. If it spots you, it wakes the cat.</p></li>
+					<li class="reveal"><img src="/assets/v2/ui/i_ear.avif" alt="" width="186" height="268" loading="lazy"><h3 class="small">The ear</h3><p>Hangs from the ceiling and lets the guard hear what you're saying.</p></li>
+					<li class="reveal"><img src="/assets/v2/ui/i_nose.avif" alt="" width="198" height="260" loading="lazy"><h3 class="small">The nose</h3><p>Smells anyone in a hurry. It can't smell a sneak.</p></li>
+					<li class="reveal"><img src="/assets/v2/ui/i_mouth.avif" alt="" width="294" height="86" loading="lazy"><h3 class="small">The mouth</h3><p>The guard talks to you through it. And the guard has plenty of time.</p></li>
+				</ul>
+			</div>
+		</section>
+
+		<!-- Gumové ruce a pády -->
+		<section class="patch patch--teal" id="ruce">
+			<div class="wrap">
+				<div class="split split--flip">
+					<div class="reveal">
+						<h2 class="big">Your arms are rubber.</h2>
+						<ul class="facts">
+							<li>Loot hangs off arms that <b>stretch, squeak and snap</b>.</li>
+							<li>The chess queen and the big piggy bank <b>take two of you</b>. Going the same way.</li>
+							<li>Fragile things break, and so does their price.</li>
+						</ul>
+					</div>
+					<figure class="scene reveal" style="--frame:#8c5a2e">
+						<video muted loop playsinline preload="none" width="1280" height="720" data-src="/assets/v2/video/arms.mp4" data-poster="/assets/v2/img/arms.jpg" aria-label="A thief runs away from a heavy statue and his arms stretch across the whole room."></video>
+						<figcaption>One holds on, the other is already running. The arms can take it for a while.</figcaption>
+					</figure>
+				</div>
+				<div class="split" id="pady">
+					<div class="reveal">
+						<h2 class="mid">And the falls are real.</h2>
+						<p class="lead">A banana peel, a wet floor, or a chair thrown by a friend. The puppet falls however it falls, and the best one makes the morning paper.</p>
+					</div>
+					<figure class="scene reveal" style="--frame:#a33429">
+						<video muted loop playsinline preload="none" width="1280" height="720" data-src="/assets/v2/video/slip.mp4" data-poster="/assets/v2/img/slip.jpg" aria-label="A thief slips on a banana peel, flips over and falls flat."></video>
+						<figcaption>His friend warned him. Well, his friend saw it coming.</figcaption>
+					</figure>
+				</div>
+			</div>
+		</section>
+
+		<!-- Nástroje -->
+		<section class="patch patch--kraft" id="nastroje">
+			<div class="wrap">
+				<div class="head reveal">
+					<h2 class="big">One tool each.</h2>
+					<p class="lead">Sort it out beforehand, because talking gets tricky inside. No tool for the door? Hide in a wardrobe, crawl through the vents or freeze among the mannequins.</p>
+				</div>
+				<ul class="kit">
+					<li><img src="/assets/v2/ui/i_spray.avif" alt="" width="188" height="254" loading="lazy"><h3 class="small">Ink</h3><p>Splashes an eye or a nose. The guard loses that sense.</p></li>
+					<li><img src="/assets/v2/ui/i_jammer.avif" alt="" width="130" height="276" loading="lazy"><h3 class="small">Lullaby</h3><p>Puts nearby ears to sleep. For a while, talk all you like.</p></li>
+					<li><img src="/assets/v2/ui/i_crowbar.avif" alt="" width="242" height="284" loading="lazy"><h3 class="small">Bent nail</h3><p>Pries open locked doors and display cases. The whole house hears it.</p></li>
+					<li><img src="/assets/v2/ui/i_cutter.avif" alt="" width="144" height="290" loading="lazy"><h3 class="small">Tracing wheel</h3><p>Cuts glass quietly. Just don't drop it afterwards.</p></li>
+				</ul>
+				<div class="split" style="margin-top:clamp(80px,9vw,120px)">
+					<div class="reveal">
+						<h3 class="mid">If it's in the van, it counts.</h3>
+						<p class="lead">Your van is a shoebox on button wheels. Throw the loot in, it can't break in there. You just have to hit it.</p>
+					</div>
+					<figure class="scene reveal" style="--frame:#33263a">
+						<video muted loop playsinline preload="none" width="1280" height="720" data-src="/assets/v2/video/load.mp4" data-poster="/assets/v2/img/load.jpg" aria-label="A thief throws loot into a van made from a shoebox."></video>
+					</figure>
+				</div>
+			</div>
+		</section>
+
+		<!-- Hlídač -->
+		<section class="patch patch--navy" id="ochranka">
+			<div class="wrap">
+				<div class="guard">
+					<img class="guard__figure" src="/assets/v2/ui/guard.avif" alt="The guard: a knitted puppet in a blue sweater with a cap, a tie and a moustache." width="336" height="760" loading="lazy">
+					<div class="reveal">
+						<h2 class="big">One of you is the guard.</h2>
+						<p class="lead">The guard sits at the desk and sees what the house sees. They lock your doors, sound the alarm, turn off the lights. And once they know where you are, they wind up the wasp.</p>
+					</div>
+				</div>
+				<div class="pair">
+					<figure class="scene reveal" style="--frame:#80571a">
+						<video muted loop playsinline preload="none" width="1280" height="720" data-src="/assets/v2/video/sting.mp4" data-poster="/assets/v2/img/sting.jpg" aria-label="A wind-up wasp flies in needle first and stings a thief, his stuffing flies out."></video>
+						<figcaption><b>A wind-up wasp.</b> It flies needle first and one winding lasts almost a minute. Knock it down with a chair and it's yours.</figcaption>
+					</figure>
+					<figure class="scene reveal" style="--frame:#35566f">
+						<img src="/assets/v2/img/desk_en.jpg" alt="The guard's desk: screens showing what the eyes see and a room panel with commands." width="1280" height="720" loading="lazy">
+						<figcaption><b>The desk.</b> Pick a room, then lock it, set off the alarm, turn off the lights or have a word with the thieves.</figcaption>
+					</figure>
+					<figure class="scene reveal" style="--frame:#5a3f78">
+						<video muted loop playsinline preload="none" width="1280" height="720" data-src="/assets/v2/video/lamps.mp4" data-poster="/assets/v2/img/lamps.jpg" aria-label="The lights go out and the thieves switch on their headlamps."></video>
+						<figcaption><b>Lights out.</b> Without a headlamp you can't see. With one, the guard can see you.</figcaption>
+					</figure>
+					<figure class="scene reveal" style="--frame:#a33429">
+						<img src="/assets/v2/img/cage_en.jpg" alt="A caught thief in the hamster cage in the guard's office." width="1280" height="720" loading="lazy">
+						<figcaption><b>The hamster cage.</b> Get stung with nobody to help you up and you end up here. The crew can pick the lock with a needle, or the prisoner can offer a bribe.</figcaption>
+					</figure>
+				</div>
+				<div class="alone reveal">
+					<div>
+						<h3 class="mid">Nobody wants to guard? The house guards itself.</h3>
+						<p>Just leave the bin in the pub empty. The house listens, locks, turns off the lights and sends the wasp, so two of you are enough for a job.</p>
+					</div>
+					<blockquote>“Please stop talking into my ear.”</blockquote>
+				</div>
+			</div>
+		</section>
+
+		<!-- Kočka -->
+		<section class="patch patch--night cat" id="kocka">
+			<div class="wrap">
+				<div class="cat__grid">
+					<div class="cat__text">
+						<h2 class="big reveal">Then the cat comes.</h2>
+						<p class="lead reveal">Her name is Mittens and she wants to play. Once she's awake, you have a few minutes to get into the van. Whoever stays outside becomes her new toy and gets no share.</p>
+						<dl class="wake reveal">
+							<div><dt>A sting</dt><dd>wakes her right away</dd></div>
+							<div><dt>A thief in the cage</dt><dd>right away, too</dd></div>
+							<div><dt>An eye that spots you</dt><dd>only after the first 40 seconds</dd></div>
+							<div><dt>An ear or a nose</dt><dd>won't wake her, they only tip off the guard</dd></div>
+						</dl>
+					</div>
+					<div class="cat__peek" id="cat-peek">
+						<img src="/assets/v2/ui/cat_asleep.avif" alt="A giant ginger cat with a red collar and a bell." width="620" height="524" loading="lazy">
+						<img src="/assets/v2/ui/cat_awake.avif" alt="" width="620" height="524" loading="lazy">
+					</div>
+				</div>
+			</div>
+		</section>
+		<section class="patch patch--moss" id="utek">
+			<div class="wrap split">
+				<div class="reveal">
+					<h2 class="mid">No more whispering. Now you run.</h2>
+					<p class="lead">Wait for a friend, go back for one last thing, or shut the doors and drive? You all decide at once, loudly.</p>
+				</div>
+				<figure class="scene reveal" style="--frame:#a33429">
+					<video muted loop playsinline preload="none" width="1280" height="720" data-src="/assets/v2/video/prowl.mp4" data-poster="/assets/v2/img/prowl.jpg" aria-label="The giant cat wakes up above the department store roof and the thieves run."></video>
 				</figure>
 			</div>
 		</section>
 
-		<!-- Achievements: hidden so nobody sees them by accident -->
-		<section class="section" id="uspechy">
+		<!-- Hospoda -->
+		<section class="patch patch--red" id="hospoda">
 			<div class="wrap">
-				<div class="section__head section__head--center reveal">
-					<p class="eyebrow">Achievements</p>
-					<h2 class="h2">21 achievements. <em>Some of them embarrassing.</em></h2>
-					<p class="lead">There's a board in the pub where the crew sees who has what. Finding them yourself is half the fun, so they're hidden here.</p>
-				</div>
-				<details class="ach reveal">
-					<summary class="ach__toggle"><span class="ach__show">Show achievements</span><span class="ach__hide">Hide achievements</span><small>Contains spoilers</small></summary>
-					<div class="ach__grid">
-						<article class="clip"><p class="clip__band"><span>Achievement</span><span>Thief</span></p><h3>Payday</h3><p>Win a heist as a thief.</p></article>
-						<article class="clip"><p class="clip__band"><span>Achievement</span><span>Thief</span></p><h3>Clean Job</h3><p>Win without a single alert.</p></article>
-						<article class="clip clip--rare"><p class="clip__band"><span>Rare achievement</span><span>Thief</span></p><h3>Photo Finish</h3><p>Win with under 10 seconds left.</p></article>
-						<article class="clip clip--rare"><p class="clip__band"><span>Rare achievement</span><span>Thief</span></p><h3>Art Collector</h3><p>Drive off with just a rubber duck.</p></article>
-						<article class="clip"><p class="clip__band"><span>Achievement</span><span>Thief</span></p><h3>Joyride</h3><p>Drive off with an empty van.</p></article>
-						<article class="clip"><p class="clip__band"><span>Achievement</span><span>Thief</span></p><h3>Workplace Accident</h3><p>Slip while carrying something big.</p></article>
-						<article class="clip"><p class="clip__band"><span>Achievement</span><span>Thief</span></p><h3>Bar Fight</h3><p>Hit a teammate with a thrown chair.</p></article>
-						<article class="clip"><p class="clip__band"><span>Achievement</span><span>Thief</span></p><h3>Overstretched</h3><p>Snap your rubber arms.</p></article>
-						<article class="clip"><p class="clip__band"><span>Achievement</span><span>Thief</span></p><h3>Finders Keepers</h3><p>Steal the guard&#x27;s drone.</p></article>
-						<article class="clip clip--rare"><p class="clip__band"><span>Rare achievement</span><span>Thief</span></p><h3>Shot Down</h3><p>Down the drone with a thrown object.</p></article>
-						<article class="clip"><p class="clip__band"><span>Achievement</span><span>Thief</span></p><h3>Early Release</h3><p>Walk out of the cell mid-round.</p></article>
-						<article class="clip"><p class="clip__band"><span>Achievement</span><span>Thief</span></p><h3>Window Display</h3><p>Pose as a mannequin for 30 seconds.</p></article>
-						<article class="clip"><p class="clip__band"><span>Achievement</span><span>Guard</span></p><h3>Closing Time</h3><p>Lock up every thief.</p></article>
-						<article class="clip clip--rare"><p class="clip__band"><span>Rare achievement</span><span>Guard</span></p><h3>Short Shift</h3><p>Everyone in the cell in a minute.</p></article>
-						<article class="clip clip--rare"><p class="clip__band"><span>Rare achievement</span><span>Guard</span></p><h3>Not a Penny</h3><p>End a round with an empty van.</p></article>
-						<article class="clip clip--rare"><p class="clip__band"><span>Rare achievement</span><span>Guard</span></p><h3>Lights Out</h3><p>Tase a headlamp in the dark.</p></article>
-						<article class="clip"><p class="clip__band"><span>Achievement</span><span>Guard</span></p><h3>Hat Trick</h3><p>Tase three thieves in one round.</p></article>
-						<article class="clip"><p class="clip__band"><span>Achievement</span><span>Guard</span></p><h3>Out of Range</h3><p>Lose the drone outside.</p></article>
-						<article class="clip"><p class="clip__band"><span>Achievement</span><span>Pub</span></p><h3>Bullseye</h3><p>Hit the bullseye in the pub.</p></article>
-						<article class="clip"><p class="clip__band"><span>Achievement</span><span>Pub</span></p><h3>Quota Met</h3><p>Meet the boss&#x27;s quota.</p></article>
-						<article class="clip"><p class="clip__band"><span>Achievement</span><span>Pub</span></p><h3>Fired</h3><p>Get fired by the boss.</p></article>
+				<div class="split split--flip">
+					<div class="reveal">
+						<h2 class="big">Between jobs, the pub.</h2>
+						<p class="lead">The Golden Crook is a pub in a cigar box. The crew meets here, makes plans and argues about whose fault it was last time.</p>
+						<ul class="facts">
+							<li><b>A knife in the job board</b> picks the job. The bin picks the guard.</li>
+							<li>Spend the crew kitty <b>on upgrades at the boss's shop</b> and your own share on hats at the coat rack.</li>
+							<li>Miss the boss's quota and <b>you're fired</b>. Right across the pub.</li>
+							<li>Meanwhile there's pool, darts, a jukebox, a photo booth, helium and a shot of rum extract.</li>
+						</ul>
 					</div>
-				</details>
+					<figure class="scene reveal" style="--frame:#6b4518">
+						<video muted loop playsinline preload="none" width="1280" height="720" data-src="/assets/v2/video/tavern.mp4" data-poster="/assets/v2/img/tavern.jpg" aria-label="Two thieves in the pub throw knives at the job board and dance."></video>
+						<figcaption>You vote with a knife. A tie is settled by luck.</figcaption>
+					</figure>
+				</div>
 			</div>
 		</section>
 
-		<!-- Download and tester guide -->
-		<section class="section download" id="stahnout">
+		<!-- Místa -->
+		<section class="patch patch--teal" id="mista">
 			<div class="wrap">
-				<div class="section__head section__head--center reveal">
-					<p class="eyebrow if-playtest">You're invited to the job</p>
-					<p class="eyebrow if-soon">Coming soon to Steam</p>
-					<h2 class="h2 if-playtest">Get the demo <em>and bring your crew</em></h2>
-					<h2 class="h2 if-soon">Add it <em>to your wishlist</em></h2>
-					<p class="lead if-playtest">Hush Heist is being playtested with invited players right now. The demo is free, things break now and then, and that makes it even funnier.</p>
-					<p class="lead if-soon">Hush Heist is headed to Steam. Wishlist it, and until it's out, play the playtest demo.</p>
+				<div class="head reveal">
+					<h2 class="big">Six places you weren't invited to.</h2>
+					<p class="lead">All but the store are laid out differently from job to job. No learning them by heart.</p>
 				</div>
-				<div class="dossier reveal">
-					<p class="stamp if-playtest" aria-hidden="true"><b>Playtest</b><small>invite only</small></p>
+				<ul class="places">
+					<li><img src="/assets/v2/img/place_store.jpg" alt="" width="960" height="600" loading="lazy"><h3 class="small">Department store</h3><p>Toy bricks, up in the attic. Jewelry, electronics and a rubber duck exhibited as art.</p></li>
+					<li><img src="/assets/v2/img/place_villa.jpg" alt="" width="960" height="600" loading="lazy"><h3 class="small">The villa</h3><p>Wicker, in the winter garden under a lemon tree. The owner's at the cottage.</p></li>
+					<li><img src="/assets/v2/img/place_museum.jpg" alt="" width="960" height="600" loading="lazy"><h3 class="small">The museum</h3><p>Books on a desk. The dinosaur skeleton won't tell on you. The ear above it will.</p></li>
+					<li><img src="/assets/v2/img/place_bank.jpg" alt="" width="960" height="600" loading="lazy"><h3 class="small">The bank</h3><p>Cookie tins in the kitchen. One of you turns the dial, the other listens.</p></li>
+					<li><img src="/assets/v2/img/place_casino.jpg" alt="" width="960" height="600" loading="lazy"><h3 class="small">The casino</h3><p>Playing cards in the game room. You can steal a slot machine. It just keeps winning.</p></li>
+					<li><img src="/assets/v2/img/place_studio.jpg" alt="" width="960" height="600" loading="lazy"><h3 class="small">The TV station</h3><p>Videotapes in the workshop. The camera takes two of you, the anchor's wig takes one.</p></li>
+				</ul>
+				<div class="nights reveal">
 					<div>
-						<h3 style="font:400 34px/1 var(--display);text-transform:uppercase">Demo for Windows and Mac</h3>
-						<div class="dl__buttons" id="download-buttons">
-							<a class="btn btn--steam btn--xl if-soon" data-steam href="#stahnout">
-								<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5l-1.2-1.1C6.2 15.3 3.5 12.8 3.5 9.6A4.6 4.6 0 0 1 8.1 5c1.5 0 2.9.7 3.9 1.8A5.1 5.1 0 0 1 15.9 5a4.6 4.6 0 0 1 4.6 4.6c0 3.2-2.7 5.7-7.3 9.8z" /></svg>
-								<span class="btn__text">Wishlist on Steam<small>coming soon</small></span>
-							</a>
-							<a class="btn btn--gold btn--xl" id="download-win" href="https://github.com/Matyhead/startheist-web/releases/latest/download/HushHeist-demo.zip">
-								<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" /></svg>
-								<span class="btn__text">Download for Windows<small data-meta>latest build, zip about 170 MB</small></span>
-							</a>
-							<a class="btn btn--ghost btn--xl" id="download-mac" href="https://github.com/Matyhead/startheist-web/releases/latest/download/HushHeist-mac.zip">
-								<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" /></svg>
-								<span class="btn__text">Download for Mac<small data-meta>latest build, zip about 190 MB</small></span>
-							</a>
+						<h3 class="mid">Some nights are worse.</h3>
+						<p style="margin-top:14px">A sticker on the job card tells you what's coming.</p>
+					</div>
+					<dl>
+						<div><dt>Thunderstorm</dt><dd>Lightning kills the lights, thunder drowns out steps and voices.</dd></div>
+						<div><dt>Auditors</dt><dd>Valuables are worth half as much again, and the guard gets more eyes.</dd></div>
+						<div><dt>Broken AC</dt><dd>The vents rattle, but a few windows are open.</dd></div>
+						<div><dt>Sleepy guard</dt><dd>Eyes report slower and the wasp has a weaker spring.</dd></div>
+						<div><dt>Wet floors</dt><dd>The cleaner just mopped. Run and you slip.</dd></div>
+						<div><dt>Open house</dt><dd>Nothing is locked, but there are more noses.</dd></div>
+					</dl>
+				</div>
+			</div>
+		</section>
+
+		<!-- Noviny -->
+		<section class="patch" id="noviny">
+			<div class="wrap news">
+				<div class="reveal">
+					<h2 class="big">By morning it's in the paper.</h2>
+					<p class="lead">Every round ends on the front page of a tabloid. Save the funniest moment of the night as a GIF and send it to whoever would rather not talk about it.</p>
+				</div>
+				<article class="paper reveal" aria-label="A sample of the in-game newspaper">
+					<div class="paper__top"><b>The Grapevine</b><span>Morning edition<br>Thursday · $1</span></div>
+					<div class="paper__lead">
+						<h3>Casino loses $27,500</h3>
+						<p>The culprits drove off in a shoebox, size 10. The guard says they heard nothing.</p>
+						<div class="paper__stamp">Thieves<br>win</div>
+					</div>
+					<div class="paper__cols">
+						<div>
+							<img src="/assets/v2/img/slip.jpg" alt="" width="1280" height="720" loading="lazy">
+							<small>A culprit fleeing across a freshly mopped floor.</small>
 						</div>
+						<div>
+							<h4>In brief</h4>
+							<p>One eye saw nothing but black in the morning. Someone had splashed ink in it.</p>
+							<p>A rubber duck disappeared from the gallery. The store listed it as a work of art.</p>
+							<p>Neighbours on the next shelf heard whispering during the night.</p>
+						</div>
+					</div>
+					<p class="paper__ads">Looking for a left sock. The right one can't cope alone. · Whispering for beginners, first lesson free. · For sale: balaclava, knitted, worn once.</p>
+				</article>
+			</div>
+		</section>
+
+		<!-- Úspěchy -->
+		<section class="patch patch--kraft" id="uspechy">
+			<div class="wrap">
+				<div class="head reveal">
+					<h2 class="big">21 patches for your sweater.</h2>
+					<p class="lead">Achievements for heists that went well. And mostly for the other kind.</p>
+				</div>
+				<ul class="badges">
+					<li><img src="/assets/v2/ach/payday.jpg" alt="" width="160" height="160" loading="lazy"><h3>Payday</h3><p>Win a heist as a thief.</p></li>
+					<li><img src="/assets/v2/ach/clean_job.jpg" alt="" width="160" height="160" loading="lazy"><h3>Clean Job</h3><p>Win without a single alert.</p></li>
+					<li><img src="/assets/v2/ach/photo_finish.jpg" alt="" width="160" height="160" loading="lazy"><h3>Photo Finish</h3><p>Win with under 10 seconds left.</p></li>
+					<li><img src="/assets/v2/ach/art_collector.jpg" alt="" width="160" height="160" loading="lazy"><h3>Art Collector</h3><p>Drive off with just a rubber duck.</p></li>
+					<li><img src="/assets/v2/ach/joyride.jpg" alt="" width="160" height="160" loading="lazy"><h3>Joyride</h3><p>Drive off with an empty van.</p></li>
+					<li><img src="/assets/v2/ach/workplace_accident.jpg" alt="" width="160" height="160" loading="lazy"><h3>Workplace Accident</h3><p>Slip while carrying something big.</p></li>
+					<li><img src="/assets/v2/ach/bar_fight.jpg" alt="" width="160" height="160" loading="lazy"><h3>Bar Fight</h3><p>Hit a teammate with a thrown chair.</p></li>
+					<li><img src="/assets/v2/ach/overstretched.jpg" alt="" width="160" height="160" loading="lazy"><h3>Overstretched</h3><p>Snap your rubber arms.</p></li>
+					<li><img src="/assets/v2/ach/finders_keepers.jpg" alt="" width="160" height="160" loading="lazy"><h3>Finders Keepers</h3><p>Steal the guard's wasp.</p></li>
+					<li><img src="/assets/v2/ach/shot_down.jpg" alt="" width="160" height="160" loading="lazy"><h3>Shot Down</h3><p>Down the wasp with a thrown object.</p></li>
+					<li><img src="/assets/v2/ach/early_release.jpg" alt="" width="160" height="160" loading="lazy"><h3>Early Release</h3><p>Walk out of the cage mid-round.</p></li>
+					<li><img src="/assets/v2/ach/window_display.jpg" alt="" width="160" height="160" loading="lazy"><h3>Window Display</h3><p>Pose as a mannequin for 30 seconds.</p></li>
+					<li><img src="/assets/v2/ach/closing_time.jpg" alt="" width="160" height="160" loading="lazy"><h3>Closing Time</h3><p>Guard: cage every thief.</p></li>
+					<li><img src="/assets/v2/ach/short_shift.jpg" alt="" width="160" height="160" loading="lazy"><h3>Short Shift</h3><p>Guard: cage the whole crew in the first minute.</p></li>
+					<li><img src="/assets/v2/ach/not_a_penny.jpg" alt="" width="160" height="160" loading="lazy"><h3>Not a Penny</h3><p>Guard: end a round with an empty van.</p></li>
+					<li><img src="/assets/v2/ach/lights_out.jpg" alt="" width="160" height="160" loading="lazy"><h3>Lights Out</h3><p>Guard: sting a thief with a headlamp on in the dark.</p></li>
+					<li><img src="/assets/v2/ach/hat_trick.jpg" alt="" width="160" height="160" loading="lazy"><h3>Hat Trick</h3><p>Guard: sting three thieves in one round.</p></li>
+					<li><img src="/assets/v2/ach/out_of_range.jpg" alt="" width="160" height="160" loading="lazy"><h3>Out of Range</h3><p>Guard: lose the wasp outside.</p></li>
+					<li><img src="/assets/v2/ach/bullseye.jpg" alt="" width="160" height="160" loading="lazy"><h3>Bullseye</h3><p>Hit the bullseye in the pub.</p></li>
+					<li><img src="/assets/v2/ach/quota_met.jpg" alt="" width="160" height="160" loading="lazy"><h3>Quota Met</h3><p>Meet the boss's quota.</p></li>
+					<li><img src="/assets/v2/ach/fired.jpg" alt="" width="160" height="160" loading="lazy"><h3>Fired</h3><p>Get fired by the boss.</p></li>
+				</ul>
+			</div>
+		</section>
+
+		<!-- Stažení -->
+		<section class="patch patch--paper" id="stahnout">
+			<div class="wrap">
+				<div class="get">
+					<div class="reveal">
+						<h2 class="big if-playtest">Get the demo and bring your crew.</h2>
+						<h2 class="big if-soon">Add it to your wishlist.</h2>
+						<p class="lead if-playtest">Hush Heist is being playtested with invited players right now. The demo is free, and things break in it now and then.</p>
+						<p class="lead if-soon">Hush Heist is headed to Steam. Until it's out, play the playtest demo.</p>
+						<div class="get__buttons" id="download-buttons">
+							<a class="btn btn--steam if-soon" data-steam href="#stahnout"><span>Wishlist on Steam<small>coming soon</small></span></a>
+							<a class="btn" id="download-win" href="https://github.com/Matyhead/startheist-web/releases/latest/download/HushHeist-demo.zip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16" /></svg><span>Download for Windows<small data-meta>latest build, zip about 170 MB</small></span></a>
+							<a class="btn btn--plain" id="download-mac" href="https://github.com/Matyhead/startheist-web/releases/latest/download/HushHeist-mac.zip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16" /></svg><span>Download for Mac<small data-meta>latest build, zip about 190 MB</small></span></a>
+						</div>
+						<p class="old"><b>The demo is still the older version.</b> Same rules and keys, but it looks different from this page: a drone instead of the wasp, microphones instead of ears and a SWAT team instead of the cat.</p>
 						<ul class="reqs">
-							<li>Windows 10 or 11 (64-bit), or a Mac with macOS 13 or newer (Apple Silicon; Intel from macOS 11)</li>
-							<li>Steam running and logged in (you don't buy anything there, it just has to be running)</li>
+							<li>Windows 10 or 11 (64-bit), or a Mac with macOS 13 or newer (Intel from macOS 11)</li>
+							<li>Steam running and logged in. You don't buy anything there, it just has to be running.</li>
 							<li>A microphone and headphones. Without a mic it's half the fun.</li>
 							<li>On a Mac, a mouse: right click throws and shoves.</li>
 						</ul>
 					</div>
 					<ol class="steps" id="navod">
-						<li>
-							<h3>Extract the whole zip</h3>
-							<p><b>Windows:</b> right click the zip, <b>Extract All</b>. Don't run the game from inside the zip, the Steam libraries would be missing. <b>Mac:</b> double click the zip to get HushHeist.app.</p>
-						</li>
-						<li>
-							<h3>Start Steam and log in</h3>
-							<p>In Steam the game shows up as “Spacewar”. That's the test ID for games in development, it's fine.</p>
-						</li>
-						<li>
-							<h3>Launch the game</h3>
-							<p><b>Windows:</b> HushHeist.exe. On the blue “Windows protected your PC” screen click <b>More info</b> and <b>Run anyway</b>.</p>
-							<p><b>Mac:</b> macOS blocks it the first time. Click <b>Done</b>, open <b>System Settings › Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b>. When asked about the microphone, click Allow.</p>
-						</li>
-						<li>
-							<h3>First time?</h3>
-							<p><b>HOW TO PLAY</b> has a short intro for both the thief and the guard. The game starts in your Steam or system language. You can change it in <b>SETTINGS › Language</b>.</p>
-						</li>
-						<li>
-							<h3>Host and invite your friends</h3>
-							<p>The host clicks <b>HOST GAME</b> and sends invites from the pub with <kbd>Esc</kbd> › <b>INVITE FRIENDS</b>. Everyone else already has the game running and clicks the invite in Steam chat, or <b>FIND GAME</b> in the menu.</p>
-							<p class="note">The Steam overlay (<kbd>Shift</kbd>+<kbd>Tab</kbd>) doesn't work in the demo, because the game isn't launched from Steam. Invite through Esc in the pub.</p>
-						</li>
+						<li><h3 class="small">Extract the whole zip</h3>
+							<p><b>Windows:</b> right click the zip, <b>Extract All</b>. Don't run the game from inside the zip, the Steam libraries would be missing. <b>Mac:</b> double click the zip.</p></li>
+						<li><h3 class="small">Start Steam and log in</h3>
+							<p>The game shows up there as “Spacewar”. That's the test ID for games in development, it's fine.</p></li>
+						<li><h3 class="small">Launch the game</h3>
+							<p><b>Windows:</b> on the blue “Windows protected your PC” screen click <b>More info</b> and <b>Run anyway</b>.</p>
+							<p><b>Mac:</b> macOS blocks it the first time. Click <b>Done</b>, open <b>System Settings → Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b>. When asked about the microphone, click Allow.</p></li>
+						<li><h3 class="small">Play the intro</h3>
+							<p><b>HOW TO PLAY</b> has a short intro for both the thief and the guard. You can change the language in <b>SETTINGS → Language</b>.</p></li>
+						<li><h3 class="small">Host and invite your friends</h3>
+							<p>The host clicks <b>HOST GAME</b> and sends invites from the pub with <kbd>Esc</kbd> and <b>INVITE FRIENDS</b>. Everyone else already has the game running and clicks the invite in Steam chat, or <b>FIND GAME</b> in the menu. The Steam overlay doesn't work in the demo.</p></li>
 					</ol>
 				</div>
 				<div class="shout">
-					<div class="shout__share reveal">
-						<h3>Pass it on</h3>
-						<p>Had fun? Send the link to other crews. More players, more blunders in the papers.</p>
-						<button class="btn btn--gold btn--sm" type="button" data-share data-done="Link copied">Copy the startheist.com link</button>
+					<div class="reveal">
+						<h3 class="mid">Pass it on. Out loud is fine.</h3>
+						<p>A link for another crew that can't keep quiet.</p>
+						<button class="btn btn--sm" type="button" data-share data-done="Link copied">Copy the link</button>
 					</div>
 					<div class="reveal" id="zpetna-vazba">
-						<h3>Feedback</h3>
-						<p>A bug, a stuck spot or an idea? <span data-feedback-text>Message whoever invited you.</span> A GIF from the paper or a screenshot helps too.</p>
-						<a class="btn btn--ghost btn--sm" data-feedback href="#zpetna-vazba" hidden>Send feedback</a>
+						<h3 class="mid">Something broke?</h3>
+						<p><span data-feedback-text>Message whoever invited you.</span> The report the game saves when you press <kbd>F7</kbd> helps a lot.</p>
+						<a class="btn btn--plain btn--sm" data-feedback href="#zpetna-vazba" hidden>Send feedback</a>
 					</div>
 				</div>
 			</div>
 		</section>
 
-		<!-- FAQ -->
-		<section class="section section--panel" id="faq">
+		<!-- Časté dotazy -->
+		<section class="patch" id="faq">
 			<div class="wrap wrap--narrow">
-				<div class="section__head reveal">
-					<p class="eyebrow">FAQ</p>
-					<h2 class="h2">When something's off</h2>
-				</div>
+				<div class="head reveal"><h2 class="big">When something's off</h2></div>
 				<div class="faq reveal">
-					<details>
-						<summary>How many of us do we need?</summary>
-						<p>It plays from two: either you both steal while the computer guards, or one of you guards. Alone, <b>TRAINING</b> lets you play a thief against the computer or go through the guided intro. It plays best with three thieves and one guard, up to seven players.</p>
-					</details>
-					<details>
-						<summary>My friend clicked the invite and Steam wants to install Spacewar</summary>
-						<p>Hush Heist has to be running before you click the invite. Close the Steam window, start the game and click the invite again. Or pick the host's lobby under <b>FIND GAME</b> (a new one shows up after a few seconds, or hit <b>REFRESH</b>).</p>
-					</details>
-					<details>
-						<summary>macOS says the app is damaged</summary>
-						<p>Open Terminal, type <code>xattr -dr com.apple.quarantine</code>, a space, drag HushHeist.app into the window and press Enter. Then open the game again. On macOS 14 and older you can also right click HushHeist.app and choose Open. The game window appears once you answer the microphone prompt.</p>
-					</details>
-					<details>
-						<summary>My friends can't hear me</summary>
-						<p>On Windows open Settings, Privacy, Microphone and allow desktop apps. On a Mac open System Settings, Privacy &amp; Security, Microphone and turn on Hush Heist and Steam. Over Steam, the mic is chosen in Steam (Settings › Voice); on a local network, in the game under <b>SETTINGS › MICROPHONE</b>. That's also where the <b>TEST</b> button is: it records you and plays it right back. Someone too loud? Esc and <b>PLAYER VOICES</b> sets each person's volume.</p>
-					</details>
-					<details>
-						<summary>What if the host's game crashes?</summary>
-						<p>Another player takes over and the crew meets up at the pub. Whatever you managed to load counts toward the cash and the boss's quota. Whoever dropped out clicks <b>REJOIN</b>.</p>
-					</details>
-					<details>
-						<summary>The game is laggy</summary>
-						<p>Esc, <b>SETTINGS</b>, <b>DISPLAY &amp; MOUSE</b> and set graphics to <b>LOW</b>, or <b>VERY LOW</b>. Fullscreen is F11, on a Mac Option+Enter.</p>
-					</details>
-					<details>
-						<summary>Where are the photo booth pictures and newspaper GIFs?</summary>
-						<p>In <b>Pictures › Hush Heist</b> (on both Windows and Mac). The photo booth picture is saved for everyone in the pub at the time, the newspaper GIF for whoever clicks SAVE VIDEO.</p>
-					</details>
-					<details>
-						<summary>Can I play without Steam?</summary>
-						<p>Over a local network, yes: the menu has <b>LOCAL NETWORK</b>. Over the internet, only through Steam for now.</p>
-					</details>
+					<details><summary>How many of us do we need?</summary><p>It plays from two: either you both steal while the house guards itself, or one of you guards. It's at its best with three thieves and one guard, and seven is the maximum. Alone, there's <b>TRAINING</b>.</p></details>
+					<details><summary>Why does the demo look different from this page?</summary><p>We rebuilt the whole game: new characters, places, sounds and music. The demo you can download is the version before that. The rules haven't changed, so whatever you learn in the demo still applies.</p></details>
+					<details><summary>My friend clicked the invite and Steam wants to install Spacewar</summary><p>Hush Heist has to be running before you click the invite. Close the Steam window, start the game and click the invite again. Or pick the host's lobby under <b>FIND GAME</b>. A new one shows up after a few seconds, or hit <b>REFRESH</b>.</p></details>
+					<details><summary>macOS says the app is damaged</summary><p>Open Terminal, type <code>xattr -dr com.apple.quarantine</code>, a space, drag HushHeist.app into the window and press Enter. Then open the game again. The game window appears once you answer the microphone prompt.</p></details>
+					<details><summary>My friends can't hear me</summary><p>On Windows open Settings, Privacy, Microphone and allow desktop apps. On a Mac open System Settings, Privacy &amp; Security, Microphone and turn on Hush Heist and Steam. Over Steam, the mic is chosen in Steam (Settings → Voice). In the game, <b>SETTINGS → MICROPHONE</b> has a <b>TEST</b> button that records you and plays it right back. Someone too loud? <kbd>Esc</kbd> and <b>PLAYER VOICES</b>.</p></details>
+					<details><summary>What if the host's game crashes?</summary><p>Another player takes over and the crew meets up in the pub. Whatever you managed to load counts toward the kitty and the boss's quota. Whoever dropped out clicks <b>REJOIN</b>.</p></details>
+					<details><summary>The game is laggy</summary><p><kbd>Esc</kbd>, <b>SETTINGS</b>, <b>DISPLAY &amp; MOUSE</b> and set graphics to <b>LOW</b> or <b>VERY LOW</b>. Fullscreen is F11, on a Mac Option+Enter.</p></details>
+					<details><summary>Where are the photo booth pictures and newspaper GIFs?</summary><p>In <b>Pictures → Hush Heist</b>, on both Windows and Mac. The photo is saved for everyone in the pub at the time, the GIF for whoever clicks SAVE VIDEO.</p></details>
+					<details><summary>Can I play without Steam?</summary><p>Over a local network, yes: the menu has <b>LOCAL NETWORK</b>. Over the internet, only through Steam.</p></details>
 				</div>
 			</div>
 		</section>
 
-		<!-- Controls -->
-		<section class="section" id="ovladani">
+		<!-- Ovládání -->
+		<section class="patch patch--teal" id="ovladani">
 			<div class="wrap">
-				<div class="section__head reveal">
-					<p class="eyebrow">Controls</p>
-					<h2 class="h2">Every key in one place</h2>
-					<p class="lead">In the game, press <kbd>H</kbd> to see them. Esc opens the menu with settings, and the KEYS tab lets you rebind them.</p>
+				<div class="head reveal">
+					<h2 class="big">Every key in one place</h2>
+					<p class="lead">In the game, press <kbd>H</kbd> to see them. You can rebind them in the settings.</p>
 				</div>
-				<div class="tabs reveal">
+				<div class="tabs">
 					<div class="tabs__list" role="tablist">
 						<button role="tab" aria-selected="true" aria-controls="keys-thief" id="tab-thief">Thief</button>
 						<button role="tab" aria-selected="false" aria-controls="keys-guard" id="tab-guard">Guard</button>
 						<button role="tab" aria-selected="false" aria-controls="keys-pub" id="tab-pub">Pub</button>
 					</div>
 					<div class="keys" role="tabpanel" id="keys-thief" aria-labelledby="tab-thief">
-						<div class="key"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span>walk</div>
-						<div class="key"><span><kbd>Shift</kbd></span>run</div>
-						<div class="key"><span><kbd>Space</kbd></span>jump, climb a ledge</div>
-						<div class="key"><span><kbd>C</kbd></span>crouch</div>
-						<div class="key"><span><kbd>LMB</kbd></span>hold: grab, drag doors</div>
-						<div class="key"><span><kbd>RMB</kbd></span>throw</div>
-						<div class="key"><span><kbd>Q</kbd></span>drop</div>
-						<div class="key"><span><kbd>E</kbd></span>pocket, window, vent, van</div>
-						<div class="key"><span><kbd>1</kbd></span>take out your tool</div>
-						<div class="key"><span><kbd>L</kbd></span>headlamp</div>
-						<div class="key"><span><kbd>B</kbd></span>radio to the whole crew</div>
-						<div class="key"><span><kbd>T</kbd><kbd>G</kbd><kbd>X</kbd><kbd>F</kbd></span>wave, point, shush, dance</div>
-						<div class="key"><span><kbd>V</kbd></span>talk (with push-to-talk on)</div>
-						<div class="key"><span><kbd>Enter</kbd></span>type in chat (your character mumbles it)</div>
-						<div class="key"><span><kbd>H</kbd></span>all controls</div>
-						<div class="key"><span><kbd>Esc</kbd></span>menu and settings</div>
+						<div><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span>walk</div>
+						<div><span><kbd>Shift</kbd></span>run</div>
+						<div><span><kbd>Space</kbd></span>jump, climb a ledge</div>
+						<div><span><kbd>C</kbd></span>crouch</div>
+						<div><span><kbd>LMB</kbd></span>hold: grab, drag doors</div>
+						<div><span><kbd>RMB</kbd></span>throw</div>
+						<div><span><kbd>Q</kbd></span>drop</div>
+						<div><span><kbd>E</kbd></span>pocket, window, vent, van</div>
+						<div><span><kbd>1</kbd></span>take out your tool</div>
+						<div><span><kbd>L</kbd></span>headlamp</div>
+						<div><span><kbd>B</kbd></span>tin can to the whole crew</div>
+						<div><span><kbd>T</kbd><kbd>G</kbd><kbd>X</kbd><kbd>F</kbd></span>wave, point, shush, dance</div>
+						<div><span><kbd>V</kbd></span>talk (with push-to-talk on)</div>
+						<div><span><kbd>Enter</kbd></span>type, your puppet mumbles it</div>
+						<div><span><kbd>F7</kbd></span>report a bug</div>
+						<div><span><kbd>Esc</kbd></span>menu and settings</div>
 					</div>
 					<div class="keys" role="tabpanel" id="keys-guard" aria-labelledby="tab-guard" hidden>
-						<div class="key"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span>walk around the office</div>
-						<div class="key"><span><kbd>E</kbd></span>computer, drone goggles, buttons</div>
-						<div class="key"><span><kbd>Click</kbd></span>select a room, click a door to lock it</div>
-						<div class="key"><span><kbd>Tab</kbd></span>cameras / map</div>
-						<div class="key"><span><kbd>Space</kbd></span>enlarge camera</div>
-						<div class="key"><span><kbd>R</kbd></span>show the last alert</div>
-						<div class="key"><span><kbd>F</kbd></span>lock the selected room</div>
-						<div class="key"><span><kbd>G</kbd></span>alarm in the selected room</div>
-						<div class="key"><span><kbd>L</kbd></span>lights out in the selected room</div>
-						<div class="key"><span><kbd>T</kbd></span>hold: PA (in the drone, talk through it)</div>
-						<div class="key"><span><kbd>LMB</kbd></span>in the drone: taser</div>
-						<div class="key"><span><kbd>RMB</kbd><kbd>Q</kbd></span>in the drone: pepper spray, slippery puddle</div>
-						<div class="key"><span><kbd>Space</kbd><kbd>C</kbd></span>in the drone: up and down</div>
-						<div class="key"><span><kbd>E</kbd><kbd>Esc</kbd></span>back to your body</div>
-						<div class="key"><span><kbd>Y</kbd><kbd>N</kbd></span>take or refuse a bribe</div>
-						<div class="key"><span><kbd>H</kbd></span>all controls</div>
+						<div><span><kbd>E</kbd></span>desk, wasp goggles, buttons</div>
+						<div><span><kbd>Click</kbd></span>pick a room, click a door to lock it</div>
+						<div><span><kbd>Tab</kbd></span>eyes / map</div>
+						<div><span><kbd>Space</kbd></span>enlarge an eye</div>
+						<div><span><kbd>R</kbd></span>show the last alert</div>
+						<div><span><kbd>F</kbd></span>lock the room</div>
+						<div><span><kbd>G</kbd></span>alarm in the room</div>
+						<div><span><kbd>L</kbd></span>lights out in the room</div>
+						<div><span><kbd>T</kbd></span>hold: talk through the mouth, or from the wasp</div>
+						<div><span><kbd>LMB</kbd></span>in the wasp: stinger</div>
+						<div><span><kbd>RMB</kbd><kbd>Q</kbd></span>in the wasp: pollen and slippery oil</div>
+						<div><span><kbd>Space</kbd><kbd>C</kbd></span>in the wasp: up and down</div>
+						<div><span><kbd>Y</kbd><kbd>N</kbd></span>take or refuse a bribe</div>
+						<div><span><kbd>E</kbd><kbd>Esc</kbd></span>back to your body</div>
 					</div>
 					<div class="keys" role="tabpanel" id="keys-pub" aria-labelledby="tab-pub" hidden>
-						<div class="key"><span><kbd>E</kbd></span>at the board: throw a knife at a job</div>
-						<div class="key"><span><kbd>LMB</kbd></span>grab a bottle, pint, chair</div>
-						<div class="key"><span><kbd>RMB</kbd></span>throw, shove with empty hands</div>
-						<div class="key"><span><kbd>E</kbd></span>into the bin (you'll guard)</div>
-						<div class="key"><span><kbd>Space</kbd></span>out of the bin</div>
-						<div class="key"><span><kbd>E</kbd></span>at the boss's table: buy with crew cash</div>
-						<div class="key"><span><kbd>E</kbd></span>at the rules board (in training): guided intro</div>
-						<div class="key"><span><kbd>E</kbd></span>at the camera: crew photo</div>
-						<div class="key"><span><kbd>E</kbd></span>at the coat rack: buy and put on a hat or glasses</div>
-						<div class="key"><span><kbd>E</kbd></span>shot, cigarette, slots, jukebox</div>
-						<div class="key"><span><kbd>Hold E</kbd></span>at the pool table: cue shot</div>
-						<div class="key"><span><kbd>E</kbd></span>at a balloon: inhale helium</div>
+						<div><span><kbd>E</kbd></span>at the board: throw a knife at a job</div>
+						<div><span><kbd>E</kbd></span>into the bin (you'll guard)</div>
+						<div><span><kbd>Space</kbd></span>out of the bin</div>
+						<div><span><kbd>LMB</kbd></span>grab a bottle, a pint, a chair</div>
+						<div><span><kbd>RMB</kbd></span>throw, shove with empty hands</div>
+						<div><span><kbd>E</kbd></span>at the boss's: buy with the crew kitty</div>
+						<div><span><kbd>E</kbd></span>at the coat rack: buy and wear a hat</div>
+						<div><span><kbd>E</kbd></span>at the camera: crew photo</div>
+						<div><span><kbd>E</kbd></span>rum extract, bubble wand, slots, jukebox</div>
+						<div><span><kbd>Hold E</kbd></span>at the pool table: cue shot</div>
+						<div><span><kbd>E</kbd></span>at a balloon: inhale helium</div>
 					</div>
 				</div>
 			</div>
@@ -718,18 +541,15 @@
 
 	<footer class="footer">
 		<div class="wrap">
-			<img src="/assets/img/logo.png" alt="Hush Heist" width="140" height="55" loading="lazy">
-			<p class="if-playtest">Hush Heist is in development. This demo is an internal playtest for invited players.</p>
-			<p class="if-soon">Hush Heist is coming soon to Steam. <a data-steam href="#stahnout">Add it to your wishlist.</a></p>
-			<p class="footer__small"><a href="/" hreflang="cs" lang="cs" data-lang="cs">Česká verze</a><a href="/press">Press kit</a><span>© 2026 Hush Heist</span></p>
+			<picture><source srcset="/assets/v2/ui/logo.avif" type="image/avif"><img src="/assets/v2/ui/logo.png" alt="Hush Heist" width="160" height="97" loading="lazy"></picture>
+			<p class="if-playtest">Hush Heist is in development. The demo is an internal playtest for invited players.</p>
+			<p class="if-soon">Hush Heist is coming soon to Steam. <a data-steam href="#stahnout">Add it to your wishlist</a></p>
+			<p class="footer__small"><a href="/" hreflang="cs" lang="cs" data-lang="cs">Česká verze</a><a href="/press">Press kit</a><span>&copy; 2026 Hush Heist</span></p>
 		</div>
 	</footer>
 
-	<div class="lightbox" id="trailer" hidden>
-		<button class="lightbox__close" type="button" aria-label="Close">×</button>
-		<video controls playsinline preload="none" aria-label="Hush Heist trailer"></video>
-	</div>
+	<div class="peek" id="peek" aria-hidden="true"><p>Shh. Scroll quietly.</p></div>
 
-	<script src="/main.js" defer></script>
+	<script src="/main.js?v=v2" defer></script>
 </body>
 </html>

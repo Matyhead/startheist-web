@@ -1,6 +1,8 @@
 /* Stránka pro média: stejná látka jako web (styles.css), navíc jen tabulky, mřížky a barvy. */
 .press .patch { padding: clamp(66px, 8vw, 108px) 0; }
 .press .patch--first { padding-top: 160px; }
+/* Tady zip není. */
+.press .nav__inner { height: 62px; padding-bottom: 0; }
 .press .big { font-size: clamp(38px, 5vw, 68px); }
 .press .nav .btn { display: inline-flex; margin-left: auto; }
 .jump { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 34px; font: 400 18px/1.4 var(--cut); }
